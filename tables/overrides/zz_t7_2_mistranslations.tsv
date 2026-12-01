@@ -1,0 +1,21 @@
+entry_id	zh	ja_current	verdict	ja_fix	note	direction
+	金融业	堤防	bad		bank 撞车 river bank；改用 金融業	zh
+	金融业	岸	bad		bank 撞车 river bank	zh
+	金融业	堤	bad		bank 撞车 river bank	zh
+	中的	当てる	bad		罕见词 zhòngdì 盖过 中+的	both
+	中的	はねる	bad		罕见词 zhòngdì 盖过 中+的	both
+	中的	ぶつ	bad		罕见词 zhòngdì 盖过 中+的	both
+	心想事成	最高	bad		英文 wish you the best 错桥接 最高	both
+	心想事成	正	bad		英文桥接噪声	both
+	心想事成	絶好	bad		英文桥接噪声	both
+	心想事成	望み	bad		英文桥接噪声	both
+	处长	主要	bad		section chief 撞车 chief=主要	zh
+	处长	主	bad		section chief 撞车 chief=主	zh
+	为	為	bad		琴弦义 second string of a koto 抢默认位	zh
+	离	離	bad		姓氏 surname Li 抢默认位	zh
+	剪	姓	bad		姓氏 surname Jian 抢默认位	zh
+	剪	名字	bad		姓氏 surname Jian 抢默认位	zh
+	逐	個人	bad		副义 one by one 撞词	zh
+	审议	改めて	bad		deliberate 误桥接副词 改めて	zh
+	都	都	none		抵消 zh_top300.tsv 的 ok 顶位，zh 侧改用 すべて/all	zh
+	中	中	none		保留 (中, 中) 但取消 zh_top300 的 China 错义（改取 within）	zh

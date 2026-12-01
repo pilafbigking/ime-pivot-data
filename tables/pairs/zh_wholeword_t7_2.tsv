@@ -1,0 +1,225 @@
+mode	zh	ja	en	kana	pos	zh_trad	jmdict_seq	source	note
+wholeword	一事	一事		いちじ	名詞	一事	1162890	jmdict_kanji_form	occ=2;sc=4
+wholeword	升温	昇温	become hot	しょうおん	名詞	升溫	2858198	ai_nom_dict_stem_overlap	occ=2;sc=4
+wholeword	咬伤	咬傷	bite	こうしょう	名詞	咬傷	1760840	jmdict_kanji_overlap	occ=2;sc=4
+wholeword	大神	大神	deity	おおかみ	名詞	大神	2259770	jmdict_kanji_form	occ=2;sc=4
+wholeword	安于	満ち足りる	be content with	みちたりる	動詞	安於	1641520	pivot_cand_dict_bidir	occ=2;sc=4
+wholeword	播撒	まく	sow	まく	名詞	播撒	1524750	ai_nom_dict_first_ok	occ=2;sc=4
+wholeword	治病	治病	treat an illness	ちびょう	名詞	治病	2849592	jmdict_kanji_form	occ=2;sc=4
+wholeword	深入	深入り	penetrate deeply	ふかいり	名詞	深入	1768940	ai_nom_dict_stem_overlap	occ=2;sc=4
+wholeword	用于	使う	use in	つかう	動詞	用於	1305990	pivot_cand_dict_bidir	occ=2;sc=4
+wholeword	贵方	貴方	your side	あなた	代名詞	貴方	1223615	jmdict_kanji_overlap	occ=2;sc=4
+wholeword	亡羊补牢	亡羊補牢	act belatedly	ぼうようほろう	名詞	亡羊補牢	2832601	jmdict_kanji_form	occ=1;sc=4
+wholeword	光阴似箭	光陰矢のごとし	time flies like an arrow	こういんやのごとし	表現	光陰似箭	1272860	ai_nom_dict_first_ok	occ=1;sc=4
+wholeword	家家户户	家々	each and every family	いえいえ	名詞	家家戶戶	1587050	ai_nom_dict_stem_overlap	occ=1;sc=4
+wholeword	对牛弹琴	馬の耳に念仏	cast pearls before swine	うまのみみにねんぶつ	表現	對牛彈琴	1471580	ai_nom_dict_rev_ok	occ=1;sc=4
+wholeword	掩耳盗铃	ごまかす	deceive oneself	ごまかす	動詞	掩耳盜鈴	1271480	pivot_cand_dict_bidir	occ=1;sc=4
+wholeword	杯弓蛇影	疑心暗鬼	overly fearful	ぎしんあんき	表現	杯弓蛇影	1225600	ai_nom_dict_stem_overlap	occ=1;sc=4
+wholeword	每时每刻	刻一刻	at all times	こくいっこく	副詞	每時每刻	1285900	ai_nom_dict_rev_ok	occ=1;sc=4
+wholeword	纸上谈兵	机上の空論	armchair strategist	きじょうのくうろん	表現	紙上談兵	1220230	ai_nom_dict_stem_overlap	occ=1;sc=4
+wholeword	风和日丽	うららか	moderate wind, beautiful sun	うららか	形容動詞	風和日麗	2036250	ai_nom_dict_stem_overlap	occ=1;sc=4
+wholeword	低音炮	サブウーファー	subwoofer	サブウーファー	名詞	低音炮	2195310	ai_nom_dict_first_ok	occ=1;sc=3
+wholeword	净水器	浄水器	water purifier	じょうすいき	名詞	淨水器	1356650	jmdict_kanji_form	occ=1;sc=3
+wholeword	同花顺	ストレートフラッシュ	straight flush	ストレートフラッシュ	名詞	同花順	2497840	ai_nom_dict_first_ok	occ=1;sc=3
+wholeword	吸奶器	さく乳器	breast pump	さくにゅうき	名詞	吸奶器	2538330	ai_nom_dict_first_ok	occ=1;sc=3
+wholeword	对不上	もめる	disagree	もめる	動詞	對不上	1567630	pivot_cand_dict_bidir	occ=1;sc=3
+wholeword	性价比	コストパフォーマンス	cost-performance ratio	コストパフォーマンス	名詞	性價比	1050150	ai_nom_dict_first_ok	occ=1;sc=3
+wholeword	秉持	堅持	uphold	けんじ	名詞	秉持	1257150	ai_nom_dict_stem_overlap	occ=2;sc=2
+wholeword	管理局	管理局		かんりきょく	名詞	管理局	1214220	jmdict_kanji_form	occ=2;sc=2
+wholeword	一件	一件		いっけん	名詞	一件	1162140	jmdict_kanji_form	occ=1;sc=2
+wholeword	一夜	一夜		いちや	名詞	一夜	1576310	jmdict_kanji_form	occ=1;sc=2
+wholeword	一应	一応	all	いちおう	名詞	一應	1161170	jmdict_kanji_form	occ=1;sc=2
+wholeword	一户	一戸		いっこ	名詞	一户	1162310	jmdict_kanji_form	occ=1;sc=2
+wholeword	一曲	一曲		いっきょく	名詞	一曲	1161930	jmdict_kanji_form	occ=1;sc=2
+wholeword	一本	一本		いっぽん	名詞	一本	1166600	jmdict_kanji_form	occ=1;sc=2
+wholeword	一篇	一篇		いっぺん	名詞	一篇	1950170	jmdict_kanji_form	occ=1;sc=2
+wholeword	一部	一部		いちぶ	名詞	一部	1166180	jmdict_kanji_form	occ=1;sc=2
+wholeword	一间	一間		いっけん	名詞	一间	1161610	jmdict_kanji_form	occ=1;sc=2
+wholeword	万金	万金		まんきん	名詞	万金	1525880	jmdict_kanji_form	occ=1;sc=2
+wholeword	争取	勝ち取る	fight for	かちとる	動詞	爭取	1654530	ai_nom_dict_rev_ok	occ=1;sc=2
+wholeword	互动	相互作用	interact	そうごさよう	名詞	互動	1748850	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	五色	五色	multicolored	ごしき	名詞	五色	1578590	jmdict_kanji_form	occ=1;sc=2
+wholeword	交响	交響	symphony, symphonic	こうきょう	名詞	交響	1640080	jmdict_kanji_form	occ=1;sc=2
+wholeword	京洛	京洛		きょうらく	名詞	京洛	1578020	jmdict_kanji_form	occ=1;sc=2
+wholeword	人山人海	人波	multitude	ひとなみ	名詞	人山人海	1368980	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	仙翁	仙翁		せんのう	名詞	仙翁	2400940	jmdict_kanji_form	occ=1;sc=2
+wholeword	会师	合流	collaborate	ごうりゅう	名詞	會師	1285390	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	侧重	重点	place particular emphasis on	じゅうてん	名詞	側重	1336570	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	俗话	俗話	common saying	ぞくわ	名詞	俗話	1405700	jmdict_kanji_form	occ=1;sc=2
+wholeword	保驾护航	保護	safeguard	ほご	名詞	保駕護航	1513530	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	傻笑	にやにや	giggle	ニヤニヤ	副詞	傻笑	1009620	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	光阴	光陰	time available	こういん	名詞	光陰	1272850	jmdict_kanji_form	occ=1;sc=2
+wholeword	兴兵	出兵	send troops	しゅっぺい	名詞	興兵	1340290	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	冰糕	アイス	ice-cream	アイス	名詞	冰糕	1013970	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	冷清	寂しい	cold and cheerless	さびしい	形容詞	冷清	1579720	ai_nom_dict_key_overlap	occ=1;sc=2
+wholeword	净水	浄水	purified water	じょうすい	名詞	淨水	1356640	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	凉皮	涼皮	liangpi	リャンピー	名詞	涼皮	2855918	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	凉菜	冷菜	cold dish	れいさい	名詞	涼菜	2829767	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	凉面	冷麺	cold noodles	れいめん	名詞	涼麵	1955250	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	凳子	踏み台	stool	ふみだい	名詞	凳子	1745010	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	发祥地	発祥地	the birthplace	はっしょうち	名詞	發祥地	1477530	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	同治	同治	reign name of Qing emperor	どうち	名詞	同治	2859676	jmdict_kanji_form	occ=1;sc=2
+wholeword	名车	名車		めいしゃ	名詞	名车	2108790	jmdict_kanji_form	occ=1;sc=2
+wholeword	君臣	君臣	a ruler and his ministers	くんしん	名詞	君臣	1247300	jmdict_kanji_form	occ=1;sc=2
+wholeword	圆通	柔軟	flexible	じゅうなん	形容動詞	圓通	1335480	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	坏处	損なう	harm	そこなう	動詞	壞處	1596510	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	坑人	騙す	cheat	だます	動詞	坑人	1574550	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	垂泪	落涙	shed tears	らくるい	名詞	垂淚	1618560	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	基质	基質	base solvent	きしつ	名詞	基質	2439690	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	墨鱼	墨魚	cuttlefish	ぼくぎょ	名詞	墨魚	2563510	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	声纳	ソナー	sonar	ソナー	名詞	聲納	1987040	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	夜凉	夜涼		やりょう	名詞	夜凉	2597390	jmdict_kanji_form	occ=1;sc=2
+wholeword	夹带	持ち込む	carry within it	もちこむ	動詞	夾帶	1315590	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	委蛇	委蛇	long and winding	いい	副詞	委蛇	2846378	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	子叶	子葉	cotyledon	しよう	名詞	子葉	1647320	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	安神	鎮静	calm the nerves	ちんせい	名詞	安神	1432120	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	实事求是	実事求是	be practical and realistic	じつじきゅうぜ	名詞	實事求是	2823130	jmdict_kanji_form	occ=1;sc=2
+wholeword	客流	客足	passenger flow	きゃくあし	名詞	客流	1614690	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	家书	家書	letter to or from home or family	かしょ	名詞	家書	1192040	jmdict_kanji_form	occ=1;sc=2
+wholeword	寒流	寒流	cold air current	かんりゅう	名詞	寒流	1210550	jmdict_kanji_form	occ=1;sc=2
+wholeword	对接	ドッキング	join up	ドッキング	名詞	對接	1088280	ai_nom_dict_rev_ok	occ=1;sc=2
+wholeword	小熊	小熊		こぐま	名詞	小熊	2081090	jmdict_kanji_form	occ=1;sc=2
+wholeword	小瓶	小瓶		こびん	名詞	小瓶	1348720	jmdict_kanji_form	occ=1;sc=2
+wholeword	小费	チップ	tip	チップ	名詞	小費	1077740	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	屏障	難関	barrier	なんかん	名詞	屏障	1460900	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	展现	示す	unfold before one's eyes	しめす	動詞	展現	1317110	ai_nom_dict_key_overlap	occ=1;sc=2
+wholeword	巧匠	名工	skilled workman	めいこう	名詞	巧匠	1531460	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	师长	師長	military division level commander	しちょう	名詞	師長	1308950	jmdict_kanji_form	occ=1;sc=2
+wholeword	床上	床上		ゆかうえ	名詞	床上	1799250	jmdict_kanji_form	occ=1;sc=2
+wholeword	底线	ベースライン	bottom line	ベースライン	名詞	底線	2252660	ai_nom_dict_rev_ok	occ=1;sc=2
+wholeword	建德	建徳	Jiande	けんとく	名詞	建德	2091390	jmdict_kanji_form	occ=1;sc=2
+wholeword	开行	発車	start off	はっしゃ	名詞	開行	1477500	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	急于	たがる	eager to	たがる	助動詞	急於	2122940	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	悬疑	サスペンス	suspense	サスペンス	名詞	懸疑	1056590	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	悲壮	悲壮	solemn and stirring	ひそう	形容動詞	悲壯	1483300	jmdict_kanji_form	occ=1;sc=2
+wholeword	打雷	雷鳴	rumble with thunder	らいめい	名詞	打雷	1548470	ai_nom_dict_rev_ok	occ=1;sc=2
+wholeword	折射	屈折	refract	くっせつ	名詞	折射	1246620	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	押韵	押韻	rhyme	おういん	名詞	押韻	1180490	jmdict_kanji_form	occ=1;sc=2
+wholeword	攀岩	ロッククライミング	rock climbing	ロッククライミング	名詞	攀岩	1147640	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	教委	教委		きょうい	名詞	教委	1869960	jmdict_kanji_form	occ=1;sc=2
+wholeword	斜阳	斜陽	setting sun	しゃよう	名詞	斜陽	1322480	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	春游	春遊	spring outing	しゅんゆう	名詞	春遊	2859423	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	春花	春花		しゅんか	名詞	春花	2403610	jmdict_kanji_form	occ=1;sc=2
+wholeword	春衣	春衣		しゅんい	名詞	春衣	2570270	jmdict_kanji_form	occ=1;sc=2
+wholeword	村社	村社		そんしゃ	名詞	村社	2245740	jmdict_kanji_form	occ=1;sc=2
+wholeword	标价	値札	mark the price	ねふだ	名詞	標價	1642810	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	标志	兆し	sign	きざし	名詞	標誌	1591160	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	水声	水声		すいせい	名詞	水声	2848675	jmdict_kanji_form	occ=1;sc=2
+wholeword	江村	江村		こうそん	名詞	江村	1675120	jmdict_kanji_form	occ=1;sc=2
+wholeword	江流	かわ	river	かわ	名詞	江流	1390020	cedict_jmdict_first_bridge	occ=1;sc=2
+wholeword	温故知新	温故知新	review the old and know the new	おんこちしん	名詞	溫故知新	1781130	jmdict_kanji_form	occ=1;sc=2
+wholeword	湿热	蒸し暑い	hot and humid	むしあつい	形容詞	濕熱	1356870	ai_nom_dict_rev_ok	occ=1;sc=2
+wholeword	烦请	何卒	would you please	なにとぞ	副詞	煩請	1189140	ai_nom_dict_rev_ok	occ=1;sc=2
+wholeword	热土	祖国	homeland	そこく	名詞	熱土	1396800	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	熙熙攘攘	賑やか	bustling with activity	にぎやか	形容動詞	熙熙攘攘	1463480	ai_nom_dict_rev_ok	occ=1;sc=2
+wholeword	独有	固有	own exclusively	こゆう	形容動詞	獨有	1266730	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	用水	用水		ようすい	名詞	用水	1546350	jmdict_kanji_form	occ=1;sc=2
+wholeword	白石	白石		しろいし	名詞	白石	2126020	jmdict_kanji_form	occ=1;sc=2
+wholeword	白鸟	白鳥		はくちょう	名詞	白鸟	1475330	jmdict_kanji_form	occ=1;sc=2
+wholeword	皮货	毛皮	furs	けがわ	名詞	皮貨	1533930	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	眉头	眉頭	brows	まゆがしら	名詞	眉頭	2663810	jmdict_kanji_form	occ=1;sc=2
+wholeword	短刀	短刀		たんとう	名詞	短刀	1418800	jmdict_kanji_form	occ=1;sc=2
+wholeword	石像	石像	stone statue	せきぞう	名詞	石像	1645930	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	秀丽	秀麗	pretty	しゅうれい	形容動詞	秀麗	1332640	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	突围	突破	break a siege	とっぱ	名詞	突圍	1457100	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	篇章	チャプター	chapter	チャプター	名詞	篇章	1077970	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	紫云	紫雲	Ziyun Miao and Buyei Autonomous County	しうん	名詞	紫雲	1311650	jmdict_kanji_form	occ=1;sc=2
+wholeword	结队	隊員	troop	たいいん	名詞	結隊	1411520	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	肌肤	肌膚	skin	きふ	名詞	肌膚	1869640	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	肥肉	脂肪	fat	しぼう	名詞	肥肉	1311820	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	能级	エネルギー準位	energy level	エネルギーじゅんい	名詞	能級	1962140	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	脑脊液	脳脊髄液	cerebrospinal fluid	のうせきずいえき	名詞	腦脊液	1828220	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	菜品	料理	culinary dish	りょうり	名詞	菜品	1554310	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	蚊帐	蚊帳	mosquito net	かや	名詞	蚊帳	1590620	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	西郊	西郊		せいこう	名詞	西郊	1887530	jmdict_kanji_form	occ=1;sc=2
+wholeword	谈笑	談笑		だんしょう	名詞	谈笑	1420270	jmdict_kanji_form	occ=1;sc=2
+wholeword	豪猪	やまあらし	porcupine	やまあらし	名詞	豪豬	1755340	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	超导	超電導	superconduction	ちょうでんどう	名詞	超導	1742540	ai_nom_dict_rev_ok	occ=1;sc=2
+wholeword	软木	軟木	cork	なんぼく	名詞	軟木	2401620	jmdict_kanji_form	occ=1;sc=2
+wholeword	退潮	退潮	ebb or go out	たいちょう	名詞	退潮	1779270	jmdict_kanji_form	occ=1;sc=2
+wholeword	野猫	野猫	wildcat	のねこ	名詞	野貓	1983540	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	铁塔	鉄塔	iron tower	てっとう	名詞	鐵塔	1628800	jmdict_kanji_form	occ=1;sc=2
+wholeword	长线	長期	long term	ちょうき	名詞	長線	1429850	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	长衣	長衣		ちょうい	名詞	长衣	2872306	jmdict_kanji_form	occ=1;sc=2
+wholeword	长裤	ズボン	trousers	ズボン	名詞	長褲	1074260	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	阑尾炎	虫垂炎	appendicitis	ちゅうすいえん	名詞	闌尾炎	1426780	pivot_cand_dict_bidir	occ=1;sc=2
+wholeword	防治	防除	prevent and cure	ぼうじょ	名詞	防治	1520440	ai_nom_dict_rev_ok	occ=1;sc=2
+wholeword	际会	際会	opportunity	さいかい	名詞	際會	1618790	jmdict_kanji_form	occ=1;sc=2
+wholeword	陵寝	陵墓	tomb	りょうぼ	名詞	陵寢	1795990	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	雪景	雪景	snowscape	せっけい	名詞	雪景	1386550	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	领军	先導	lead troups	せんどう	名詞	領軍	1388280	ai_nom_dict_stem_overlap	occ=1;sc=2
+wholeword	领结	蝶ネクタイ	bow tie	ちょうネクタイ	名詞	領結	2056110	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	风雪	風雪	snowstorm	ふうせつ	名詞	風雪	1499930	jmdict_kanji_overlap	occ=1;sc=2
+wholeword	饭堂	食堂	dining hall	しょくどう	名詞	飯堂	1358550	ai_nom_dict_first_ok	occ=1;sc=2
+wholeword	高峰	高峰	peak	こうほう	名詞	高峰	1283960	jmdict_kanji_form	occ=1;sc=2
+wholeword	中国青年报	中国青年報	China Youth Daily	ちゅうごくせいねんほう	名詞	中國青年報	5747201	jmdict_kanji_overlap	occ=1;sc=1
+wholeword	他家	他家		たけ	名詞	他家	1406950	jmdict_kanji_form	occ=1;sc=1
+wholeword	副会长	副会長		ふくかいちょう	名詞	副会长	1500360	jmdict_kanji_form	occ=1;sc=1
+wholeword	吉他手	ギタリスト	guitarist	ギタリスト	名詞	吉他手	1042870	pivot_cand_dict_bidir	occ=1;sc=1
+wholeword	否决权	拒否権	veto power	きょひけん	名詞	否決權	1232420	ai_nom_dict_stem_overlap	occ=1;sc=1
+wholeword	大棚	温室	greenhouse	おんしつ	名詞	大棚	1183390	pivot_cand_dict_bidir	occ=1;sc=1
+wholeword	安贞	安貞	Antei	あんてい	名詞	安貞	2091010	jmdict_kanji_form	occ=1;sc=1
+wholeword	官办	官営	government-run	かんえい	名詞	官辦	1665720	ai_nom_dict_stem_overlap	occ=1;sc=1
+wholeword	崭露头角	頭角を現す	reveal outstanding talent	とうかくをあらわす	表現	嶄露頭角	1450800	ai_nom_dict_stem_overlap	occ=1;sc=1
+wholeword	异乡人	異郷人	stranger	いきょうじん	名詞	異鄉人	2777770	jmdict_kanji_form	occ=1;sc=1
+wholeword	心急	せっかち	anxious	せっかち	形容動詞	心急	1006550	ai_nom_dict_key_overlap	occ=1;sc=1
+wholeword	打结	結ぶ	tie a knot	むすぶ	動詞	打結	1254670	ai_nom_dict_rev_ok	occ=1;sc=1
+wholeword	最强	最強		さいきょう	名詞	最强	1293770	jmdict_kanji_form	occ=1;sc=1
+wholeword	有机酸	有機酸		ゆうきさん	名詞	有机酸	2746110	jmdict_kanji_form	occ=1;sc=1
+wholeword	死海	死海	the Dead Sea	しかい	名詞	死海	1767610	jmdict_kanji_overlap	occ=1;sc=1
+wholeword	水泡	水泡	bubble	すいほう	名詞	水泡	1372070	jmdict_kanji_overlap	occ=1;sc=1
+wholeword	沧海	滄海		そうかい	名詞	沧海	1820300	jmdict_kanji_form	occ=1;sc=1
+wholeword	焕发	煥発	shine	かんぱつ	名詞	煥發	1747570	jmdict_kanji_form	occ=1;sc=1
+wholeword	电风扇	扇風機	electric fan	せんぷうき	名詞	電風扇	1390760	pivot_cand_dict_bidir	occ=1;sc=1
+wholeword	病灶	病変	lesion	びょうへん	名詞	病灶	1710880	pivot_cand_dict_bidir	occ=1;sc=1
+wholeword	看过	看過		かんか	名詞	看过	1213780	jmdict_kanji_form	occ=1;sc=1
+wholeword	礁石	暗礁	reef	あんしょう	名詞	礁石	1154580	pivot_cand_dict_bidir	occ=1;sc=1
+wholeword	突击队员	突撃隊員	commando	とつげきたいいん	名詞	突擊隊員	1457010	jmdict_kanji_form	occ=1;sc=1
+wholeword	脚踏实地	着実	have one's feet firmly planted on the ground	ちゃくじつ	形容動詞	腳踏實地	1423050	ai_nom_dict_rev_ok	occ=1;sc=1
+wholeword	节育	産児制限	practice birth control	さんじせいげん	名詞	節育	1303800	ai_nom_dict_rev_ok	occ=1;sc=1
+wholeword	解放军报	解放軍報		かいほうぐんぽう	名詞	解放军报	5175226	jmdict_kanji_form	occ=1;sc=1
+wholeword	邻家	隣家	next-door neighbor	りんか	名詞	鄰家	1555840	jmdict_kanji_form	occ=1;sc=1
+wholeword	部首	部首	radical of a Chinese character	ぶしゅ	名詞	部首	1499400	jmdict_kanji_form	occ=1;sc=1
+wholeword	锤炼	鍛える	forge	きたえる	動詞	錘煉	1419120	pivot_cand_dict_bidir	occ=1;sc=1
+wholeword	高品质	高品質		こうひんしつ	名詞	高品质	1283930	jmdict_kanji_form	occ=1;sc=1
+wholeword	保护主义	保護主義	protectionism	ほごしゅぎ	名詞	保護主義	2432410	jmdict_kanji_overlap	occ=1;sc=0
+wholeword	因果报应	因果応報	retribution	いんがおうほう	名詞	因果報應	1822250	ai_nom_dict_first_ok	occ=1;sc=0
+wholeword	国际竞争	国際競争		こくさいきょうそう	名詞	国际竞争	1993050	jmdict_kanji_form	occ=1;sc=0
+wholeword	婚姻关系	婚姻関係		こんいんかんけい	名詞	婚姻关系	2835702	jmdict_kanji_form	occ=1;sc=0
+wholeword	常任理事	常任理事		じょうにんりじ	名詞	常任理事	2859615	jmdict_kanji_form	occ=1;sc=0
+wholeword	平均气温	平均気温		へいきんきおん	名詞	平均气温	2620300	jmdict_kanji_form	occ=1;sc=0
+wholeword	日本政府	日本政府		にほんせいふ	名詞	日本政府	2134440	jmdict_kanji_form	occ=1;sc=0
+wholeword	栖息地	生息地	habitat	せいそくち	名詞	棲息地	1940310	pivot_cand_dict_bidir	occ=1;sc=0
+wholeword	理事国	理事国		りじこく	名詞	理事国	1948360	jmdict_kanji_form	occ=1;sc=0
+wholeword	生日礼物	誕生日プレゼント	birthday gift	たんじょうびプレゼント	名詞	生日禮物	2826434	ai_nom_dict_stem_overlap	occ=1;sc=0
+wholeword	魔兽	魔獣		まじゅう	名詞	魔兽	2835905	jmdict_kanji_form	occ=1;sc=0
+en_fill	成都		Chengdu			成都		cedict_ref_en_fill	empty_en_fill;occ=3
+en_fill	西安		Xi'an			西安		cedict_ref_en_fill	empty_en_fill;occ=3
+en_fill	福州		Fuzhou			福州		cedict_ref_en_fill	empty_en_fill;occ=2
+en_fill	乌鲁木齐		Ürümqi			烏魯木齊		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	九江		Jiujiang			九江		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	云南		Yunnan Province			雲南		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	厦门		Xiamen			廈門		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	哈尔滨		Harbin			哈爾濱		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	宁夏		Ningxia Hui Autonomous Region			寧夏		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	广东		Guangdong Province			廣東		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	广西		Guangxi Zhuang Autonomous Region			廣西		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	延安		Yan'an			延安		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	昆明		Kunming			昆明		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	武汉		Wuhan			武漢		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	江陵		Jiangling			江陵		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	淮安		Huai'an			淮安		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	湖南		Hunan Province			湖南		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	西藏		Tibet Autonomous Region			西藏		cedict_ref_en_fill	empty_en_fill;occ=1
+en_fill	重庆市		Chongqing municipality			重慶市		cedict_ref_en_fill	empty_en_fill;occ=1
+zh_default_fix	金融业	金融業	financial sector	きんゆうぎょう	名詞	金融業	1682610	jmdict_kanji_form+cedict_first	mistranslation_fix_zh_default
+zh_default_fix	都	すべて	all	すべて	名詞	都	1595730	pivot_cand_#237184+cedict_first	mistranslation_fix_zh_default
+zh_default_fix	中	中	within	うち	名詞	中	1457730	pivot_cand_#626546+cedict_first	mistranslation_fix_zh_default
+zh_default_fix	处长	部門長	department head	ぶもんちょう	名詞	處長	2870728	pivot_cand_#1253042+cedict_first	mistranslation_fix_zh_default
+zh_default_fix	两	二	two	に	名詞	兩	1461140	pivot_cand_#2150+cedict_first	mistranslation_fix_zh_default
+zh_default_fix	为	する	act as	する	動詞	為	1595910	pivot_cand_#412091+cedict_first	mistranslation_fix_zh_default
+zh_default_fix	离	から	from	から	名詞	离	1245280	pivot_cand_#839440+cedict_sense	mistranslation_fix_zh_default
+zh_default_fix	里	里	lining	り	名詞	裏	1550770	pivot_cand_#477+cedict_first	mistranslation_fix_zh_default
+zh_default_fix	逐	追跡	pursue	ついせき	名詞	逐	1432560	pivot_cand_#129866+cedict_first	mistranslation_fix_zh_default
+zh_default_fix	剪	切る	cut as with scissors	きる	動詞	剪	1384830	pivot_cand_#28011+cedict_sense	mistranslation_fix_zh_default
+zh_default_fix	审议	審議	deliberate	しんぎ	名詞	審議	1360360	pivot_cand_#53263+cedict_first	mistranslation_fix_zh_default

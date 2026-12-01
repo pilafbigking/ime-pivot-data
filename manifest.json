@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "release": "data-2026-11-25b",
-  "release_url": "https://github.com/pilafbigking/ime-pivot-data/releases/tag/data-2026-11-25b",
+  "release": "data-2026-12-01",
+  "release_url": "https://github.com/pilafbigking/ime-pivot-data/releases/tag/data-2026-12-01",
   "license": "CC BY-SA 4.0",
-  "source_version": "CC-CEDICT 2026-09-27; JMdict 2026-09-26; Tatoeba 2026-10-24; OpenCC ver.1.1.9; Unihan 16.0.0; OpenMultilingualWordNet 406bf83b3c50; zh-dict: rime-pinyin-simp 0c6861e, jieba 67fa2e3, pinyin-data 9d05c9e",
+  "source_version": "CC-CEDICT 2026-09-27; JMdict 2026-09-26; Tatoeba 2026-10-24; OpenCC ver.1.1.9; Unihan 16.0.0; OpenMultilingualWordNet 406bf83b3c50; zh-dict: rime-pinyin-simp 0c6861e, jieba 67fa2e3, pinyin-data 9d05c9e, chinese-poetry (2026-11-29)",
   "generated": {
-    "pivot_lite.bin": "2026-11-24T16:30Z",
-    "pivot_full.sqlite": "2026-11-24T16:30Z",
-    "zh-dict": "2026-11-13",
+    "pivot_lite.bin": "2026-11-30",
+    "pivot_full.sqlite": "2026-11-30",
+    "zh-dict": "2026-12-01",
     "assoc_preset_zh.bin": "2026-11-13T05:20Z"
   },
   "provenance": {
-    "note": "这批文件就是随 App 分发的那一份：pivot_lite.bin 与 pivot_full.sqlite 的 sha256 与装进 iPhone 的文件一致。2026-11-23b 重发（低分方向根因排查）：英文克隆条目只有另一侧源词词典也认这个英文时才进英文倒排（以前出现 himself→不愤不启）；保底进档的条目不再参与英文默认分配（以前 advisor、fax 变空白）；全大写缩写不再压过同拼写的小写词（it→它 / それ，IT 仍查得到信息技术）。上一版 data-2026-11-23（T5-7）加了按源词词典取英文与高频词保底进档，厚词典先收随包档全部条目再按 id 补满 20 万。候选表 / refined 与 data-2026-11-13 逐字节相同；examples/ 随厚词典重打；zh-dict/ 与 assoc/ 未变。",
-    "pipeline_commit": "0542a3d（产品仓库，私有；tables/ 下的表与该提交逐字节相同）",
+    "note": "这批文件就是随 App 分发的那一份：pivot_lite.bin 与 pivot_full.sqlite 的 sha256 与 App 内的一致。2026-12-01 重发（data-2026-12-01）：T7-2 外语行整词补档与错译修正（中文真实文章里拆成单字兜底的比例 中→日 15.7→10.9%、中→英 16.4→11.4%）；中文词库源随 2026-11-29 扩词更新（新增古诗词名句半句，来自 chinese-poetry，MIT）。候选表 / refined 内容与 data-2026-11-13 相同（重新压缩，解压后 sha256 不变）；pivot_full.sqlite 与 examples/ 是 2026-11-25 英文默认义项审计后打的那一份（App 内厚词典即此版，此前未公开）；T7-2 只重打了 pivot_lite.bin。",
+    "pipeline_commit": "2e4c522（产品仓库，私有；tables/ 下的表与该提交逐字节相同）",
     "reproduce": "用本仓库的 pivot_candidates + pivot_refined + pivot_examples 与 tables/，按 formats/ 的说明可重建。实测：重建的 pivot_lite.bin 与发布版仅文件头偏移 40–42 的 3 个字节（构建时间戳）不同；重建的 pivot_full.sqlite 所有表逐行一致，仅 meta.generated_at 不同。",
     "tatoeba_exports_used": {
       "cmn_sentences.tsv": "7894ff352baf…",
@@ -27,41 +27,41 @@
   },
   "files": {
     "pivot_lite.bin": {
-      "bytes": 17226142,
-      "sha256": "34259bad3cc62de1ae9b8dcee21efd2623f97aeec6fd538f219974b8dda47fa2",
+      "bytes": 18257865,
+      "sha256": "b4e1c090d9f04f7f3aa68d92bb56dff565288359c3587d203106601352e62fd7",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-11-25b/pivot_lite.bin",
-      "description": "5 万档二进制（随键盘分发的那一档），68,262 条 / 51,565 个中文词头 / 23,731 个日文词头（含按真实词频补的 6,919 条，见 tables/bridges/usage_pairs.tsv；英文常用词键见 tables/bridges/en_usage.tsv）"
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-01/pivot_lite.bin",
+      "description": "5 万档二进制（随键盘分发的那一档），75,208 条（2026-12-01 起含 T7-2 整词补档与错译修正，见 tables/pairs/zh_wholeword_t7_2.tsv、tables/overrides/zz_t7_2_mistranslations.tsv）"
     },
     "pivot_full.sqlite.gz": {
-      "bytes": 38811999,
-      "sha256": "2f20c0c9d8d8d196906daf9ccd9284aeb74c3e9f77c8aa1d5c8b32e999bf50b9",
+      "bytes": 38567756,
+      "sha256": "a78520221e04cec3dea8bc2fc9c9656053f4a636f9531d61040a0cb18375c21e",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-11-25b/pivot_full.sqlite.gz",
-      "description": "厚词典 SQLite（gzip），200,000 词条 / 200,000 义项 / 275,810 活用 / 190,009 例句（随宿主 App 分发）",
-      "sha256_uncompressed": "cb862ce9c50d280ee682c61a2d84d308c187498a9abad857b189b9175e32c119"
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-01/pivot_full.sqlite.gz",
+      "description": "厚词典 SQLite（gzip），200,000 词条 / 200,000 义项 / 277,480 活用 / 188,831 例句（随宿主 App 分发）",
+      "sha256_uncompressed": "aa4179f7b6263d493fed826d6b8665a8085bab681498413b22fe95bc7bde1655"
     },
     "pivot_candidates.tsv.gz": {
-      "bytes": 77525135,
-      "sha256": "fcfe0144e8ea137d57b8b4076dd64fd38d9bceb5544b39b0d825d8c3ff5f34cb",
+      "bytes": 77525114,
+      "sha256": "6e85fa9ddf4bf9f78c2f09b1c7aadfff58f0020636143c8b93d1bb9cb175d846",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-11-25b/pivot_candidates.tsv.gz",
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-01/pivot_candidates.tsv.gz",
       "description": "源形态：1,539,158 条候选对（TSV，gzip）；列见 README",
       "sha256_uncompressed": "24dfd4519abf26f7b9dc3a91f3f86caef42eeca7d573bae40d8a5fa41aa8cca5"
     },
     "pivot_refined.tsv.gz": {
-      "bytes": 30445457,
-      "sha256": "bc7c8f84a452c7d62afbb1ba443d85cd7b39f2de4a4bd598d08e78c81cc34d28",
+      "bytes": 30445439,
+      "sha256": "20e6bbee80689c3e872adb9c34ffa222c7a3833a4737968d6b4c875621cb2e7e",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-11-25b/pivot_refined.tsv.gz",
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-01/pivot_refined.tsv.gz",
       "description": "校正结果：1,539,158 行（entry_id / keep / confidence / default_key / 释义 / provider / note）；pivot_lite 与 pivot_full 的构建都读它",
       "sha256_uncompressed": "14d71464d34b3bdb4c6657166c0b20e3f2c99514e6542e4b5e2baa0ca0b25429"
     },
     "examples/pivot_examples.tsv.gz": {
-      "bytes": 5127849,
-      "sha256": "4bb376dcf39b44e1c4bfcca3261e1d3b1ce626bc896c85ed31f47f774df14c52",
+      "bytes": 5178422,
+      "sha256": "290dbb35a9458d35ce92adaa583649ebce29562cfb5180705967c23cda91473e",
       "where": "git",
-      "description": "例句缓存（gzip）：190,009 句，列 id / 中文 / 译文 / 语言 / Tatoeba 句子 id（CC BY 2.0 FR，可回溯原作者）"
+      "description": "例句缓存（gzip）：188,831 句，列 id / 中文 / 译文 / 语言 / Tatoeba 句子 id（CC BY 2.0 FR，可回溯原作者）"
     },
     "tables/pairs/en_glosses.tsv": {
       "bytes": 6599,
@@ -130,14 +130,14 @@
       "description": "人工种子词表（构建输入）"
     },
     "zh-dict/tri_zh_pinyin.5w.dict.yaml": {
-      "bytes": 3252068,
-      "sha256": "a868ddf88b4a6d7294c6926621cf06ed009b0342be3847c3b942fa50982c80f2",
+      "bytes": 4761401,
+      "sha256": "55f702016ce2b9bc85e1f0a89f517749b226732c2ad0f738e5a1ccf07c0e3ceb",
       "where": "git",
       "description": "中文输入词库源，5 万档（App 默认）：词 / 拼音 / 权重"
     },
     "zh-dict/cedict_supplement.tsv": {
-      "bytes": 1912041,
-      "sha256": "b05c149dcfec6286dbdb5fa0f411d04d9e2cbeac1396606ba2cc409cbd2103ab",
+      "bytes": 2961118,
+      "sha256": "88f70c58dc1a4c8d1cc3e31fd61a12e90644aa31db439c15e0da3c8f83edb692",
       "where": "git",
       "description": "其中的补词表（取自 CC-CEDICT + 项目自建现代词），80,151 条"
     },
@@ -160,8 +160,8 @@
       "description": "上游许可原文"
     },
     "zh-dict/README.md": {
-      "bytes": 1870,
-      "sha256": "bfc133e634ace518119f08863ec29411dc7621003f1a6b7fdc7fa45c835a5499",
+      "bytes": 2139,
+      "sha256": "36564714f29c573dd786871f906749528817ac5906c98674ccda285ea1919a8f",
       "where": "git",
       "description": "zh-dict 的来源与署名说明"
     },
@@ -206,6 +206,42 @@
       "description": "英文常用词补外语行：wordfreq 3.1.1（CC BY-SA 4.0）前 2 万英文实词里还没有外语对照的，AI 在“档里已有、自己词典释义含这个英文单词”的中/日词头里挑中的（usage_pairs.py en-items）",
       "bytes": 37846,
       "sha256": "f184b3ad59562d5ba2c85c6e8aefcc04c345c24264c685edb4ba758f6578d042"
+    },
+    "zh-dict/licenses/chinese-poetry.MIT.txt": {
+      "where": "git",
+      "bytes": 1076,
+      "sha256": "c195319aeaa3ffcbe16aa5d26eec19eae5a42f84337dd2b3dc3c9d5ccbbd6507",
+      "description": "chinese-poetry 的 MIT 许可原文（Copyright (c) 2016 JackeyGao；词库里的古诗词名句半句来自它）"
+    },
+    "tables/pairs/zh_wholeword_t7_2.tsv": {
+      "where": "git",
+      "bytes": 23870,
+      "sha256": "d7bc667080d5ae3024cc3e727504f6eae99d780c021d20cd6a40ea8ec9cbaeae",
+      "description": "T7-2 中文多字整词补档：中文真实文章里被拆成单字兜底的词，按 CC-CEDICT / JMdict 规则取整词对照；AI 只提名候选，收不收由词典规则决定"
+    },
+    "tables/overrides/zz_t7_2_mistranslations.tsv": {
+      "where": "git",
+      "bytes": 1224,
+      "sha256": "dfbb81a028b449eea5fc367edb36f1ca4609fac5c7c67ec938a1838f87e37fce",
+      "description": "T7-2 高曝光明显错译修正（如 金融业→堤防），每条带词典依据"
+    },
+    "tables/bridges/usage_new.tsv": {
+      "where": "git",
+      "bytes": 254216,
+      "sha256": "732f975c5726e0e5b0c20a2ce506f099572a4e784f2d3ce55be2286c95ea0231",
+      "description": "常用词整词补档的配对表（usage_new.py 生成，build_lite 读）"
+    },
+    "tables/bridges/default_audit.tsv": {
+      "where": "git",
+      "bytes": 61123,
+      "sha256": "39d8893473dac69ee1f9ff54ac9d951da06d65a1b224f1521c19a662f11a7895",
+      "description": "默认义项审计结果（default_audit.py 生成，build_lite 读）"
+    },
+    "tables/bridges/en_audit.tsv": {
+      "where": "git",
+      "bytes": 43633,
+      "sha256": "983fd2c1dd08334566e09725e4c6c5d0bf37ccc4703b2f234680661a1affa24a",
+      "description": "英文默认义项审计结果（en_audit.py 生成，build_lite 读）"
     }
   }
 }

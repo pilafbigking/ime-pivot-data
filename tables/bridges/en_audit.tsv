@@ -1,0 +1,1204 @@
+# 英文常用词默认译法复核（en_audit.py，en-audit-2026-11-26.1）：AI 判当前默认不是最常用义、在候选里改选的；空 = 这一侧不改。
+en	zh_current	zh_pick	ja_current	ja_pick	rank
+and	而	和	と		7
+is	是		いる	だ	10
+in	中		には	に	11
+on	上		上	に	19
+was	是		です	だ	23
+no	不		いや	いいえ	24
+not	不是	不	ない		25
+be	有的	是	ある	だ	26
+are	是		いる	です	27
+know	知道		って	知る	29
+can	可以		よろしい	できる	30
+with	跟		をもって	と	31
+so	所以		ので	だから	34
+get	得到		なる	手に入れる	40
+if	如果		たら	もし	43
+right	现在	对	正しい		44
+well	好好	好	よく		54
+will	将	要	遺言	意志	58
+as	如	作为	として		62
+look	长得	看	見える	見る	78
+were	有的	是	ある	だ	83
+take	照	拿	乗る	取る	84
+or	还是	或者	それとも	または	87
+been	有的	是	ある		88
+tell	告诉		告げる	伝える	91
+really	真的		本当	本当に	92
+man	男	男人	男		93
+by	由		までに	によって	99
+too	太	也	すぎ	も	103
+never	从没		そんな	ことがない	109
+only	唯一	只	だけ		110
+people	人	人们	人々		111
+mean	打算	意味着	つもり	意味	118
+sorry	不好意思	对不起	恐れ入る	すみません	120
+give	给		渡す	上げる	121
+am	有的	是	ある	です	123
+thank	谢谢		感謝	ありがとう	124
+any	任何		どんな	何か	125
+even	甚至		って	でも	127
+much	多		あまり	たくさん	128
+sure	管取	确定	確か		130
+thing	事	东西	こと	物	131
+first	第一		初めて	最初	134
+life	生活		生活	人生	139
+god	上帝	神	神		143
+maybe	也许		多分	もしかしたら	148
+must	必须		ならない	なければならない	149
+other	其他		他	別	151
+stop	停止		止める	やめる	153
+call	叫	打电话	電話		154
+won	赢		勝	勝つ	156
+thought	以为	想	考え		160
+those	那些		あの	あれら	165
+last	昨晚	最后	昨夜	最後	166
+better	好起来	好	治る	いい	167
+told	告诉		伝える	話す	169
+keep	保持		続ける	保つ	173
+long	久	长	長い		174
+leave	离开		出る	離れる	176
+around	前后		前後	頃	179
+ever	曾	曾经	決して	かつて	183
+guy	家伙		奴	やつ	187
+made	做		する	作る	188
+lot	地皮	许多	たくさん		193
+fine	良好		立派	いい	200
+every	每天	每	毎日	毎	206
+being		是	ある		209
+stay	留		宿る	泊まる	211
+left	离开	左	左		212
+dad	爸爸		父	お父さん	213
+mother	母	母亲	母		218
+wrong	错		悪い	違う	219
+another	另一		もう	もう一つ	226
+understand	懂		分かり	わかる	227
+remember	记得		思い出す	覚える	229
+ask	问		問う	聞く	230
+same	同一	一样	同じ		232
+show	出示	展示	示す	見せる	233
+else	其他	别的	他に		234
+found	找到		創建	見つける	237
+next	下	下次	次		238
+getting		得到	ゲット	手に入れる	239
+looking	长得		見える	見る	242
+son	儿子		息	息子	243
+try	试		みる	試す	244
+dead	死者	死人	死者	死人	248
+many	多		多く	たくさん	249
+mom	妈	妈妈	ママ		254
+trying	试图		試し	挑戦	257
+boy	男孩		少年	男の子	258
+yourself			ご自身	自分	260
+move	移	移动	動かす		270
+seen	见	看到	見る		272
+miss	想念		乗り遅れる	見逃す	274
+ready	准备好了		準備	できる	281
+head	头		首	頭	282
+knew	知道		って	知る	286
+door	户	门	ドア		289
+whole	整	整个	全体		300
+while	一会		中	間	303
+since	自从		以来	から	304
+guess	猜		察する	推測	307
+matter	事情		件	問題	309
+everyone	大家		誰も	全員	313
+hard	努力	硬	一生懸命	難しい	316
+alone	一个人		一人	一人で	318
+gone	去	走	行く	いなくなる	321
+um	呣		ううん	あの	322
+play	踢	玩	遊ぶ		326
+few	几个		少ない	いくつか	331
+anyone	有人		誰にも	誰か	336
+killed	杀		殺し	殺す	337
+turn	轮到		する	番	344
+wants	想		思う	欲	347
+soon	快	不久	すぐ	もうすぐ	352
+later	后来	以后	後で		355
+music	音乐		楽	音楽	358
+having	有		有	持つ	360
+probably	大概		大概	多分	361
+thinking	觉得	想	考える		366
+working	工作		仕事	働く	369
+stuff	东西		球威	物	375
+exactly	就是	刚好	ちょうど		376
+crazy	疯狂		クレイジー	頭がおかしい	381
+everybody	每个人		誰でも	みな	383
+change	改	改变	変え	変える	385
+far	远		遠く	遠い	391
+knows	知道		って	知る	392
+whatever	爱谁谁	任何	なんでも		394
+eyes	眼	眼睛	目		395
+hit	打		ぶつ	叩く	398
+taking			連行	取る	399
+times	倍	时代	時代	回	401
+check	支票	查	小切手	チェック	402
+point	点点	点	星	点	408
+making		做	作成	作る	414
+afraid	抱歉	怕	おびえ	怖がる	416
+dear	亲爱		惜しい	大切	419
+close	关上		密接	閉める	423
+against	反	反对	に対して		427
+set	定下		取る	セット	431
+waiting	等候		待ち	待つ	437
+hurt	少块肉	疼	傷	痛む	438
+moment	一刻	时刻	ちょっと	瞬間	440
+game	游戏		試合	ゲーム	448
+mr			様	さん	450
+stand	站起	站	立つ		453
+though	虽说	虽然	ながらも	でも	455
+cut	切		切	切る	456
+goes	行	去	行く		462
+behind	后面		後	後ろ	466
+able	有能力	能	有能	できる	470
+playing	玩耍	玩	遊ぶ		473
+shot	射		注射	一発	475
+trouble	麻烦		面倒	トラブル	477
+break	打破		破る	割る	478
+walk	散步	走	散歩	歩く	481
+town	城市	小镇	町		482
+trust	信任		信用	信頼	483
+welcome	欢迎		歓迎	ようこそ	489
+couple	夫妇		夫婦	カップル	492
+died	死		死	死ぬ	494
+cool	冷却	酷	冷える	かっこいい	495
+seems	显得	似乎	思われる	ようだ	498
+power	力量		権力	パワー	499
+telling	叙述	告诉	告げ口	伝える	503
+honey	蜂蜜		蜜	はちみつ	504
+tried	试图		試し	みる	505
+front	前		正面	前	506
+boys	男孩		少年	男の子	510
+line	排	线	列	線	511
+send	派	送	送る		512
+news	消息	新闻	ニュース		513
+stupid	蠢	笨	ばか		514
+bed	上床	床	寝る	ベッド	515
+hurry	赶到	快点	急ぐ		516
+full	充	满	満	一杯	517
+light	灯	光	明かり	光	526
+order	序	订	注文		532
+lord	洛德		貴	主	535
+hot	热		暑い	熱い	538
+pick	选		候補	選ぶ	542
+feeling	感觉		感じる	気持ち	543
+living	生活		住む	生活	544
+sort	分拣		分ける	タイプ	552
+taken	拍	拿	撮る		559
+safe	安全		無事	大丈夫	560
+book	本	书	本		562
+lives	住		暮らし	住む	569
+special	特殊	特别	特別		570
+ha	哈		はあ	ふふふ	580
+uncle	舅舅	叔叔	叔父		582
+earth	地球		地	地球	586
+touch	碰	摸	触	触る	589
+top	顶尖	顶	頂上	トップ	591
+asking	问		頼む	聞く	595
+control	控制		抑える	コントロール	598
+human	人间	人类	人間		600
+drive	驾驶		打つ	ドライブ	601
+luck	运	运气	運		605
+fast	速食	快速	早い		613
+cold	冷		風邪	寒い	614
+seem	显得	似乎	思われる	ようだ	615
+laughing	笑		笑	笑う	616
+words	字	词	言葉		617
+hang	绞死	挂	下げる	掛け	620
+till	耕种		耕す	まで	623
+others	他人	别人	他人		624
+catch	捕获	抓	捕まえる		625
+follow	遵循	跟着	従う		626
+sense	意义		意味	感覚	627
+evening	晚上		夜	夕方	630
+master	精通	主人	マスター		631
+known	认识	知道	こと		632
+sign	牌子	标志	署名	サイン	640
+somewhere	哪里	某处	どこか		642
+worked	工作		仕事	働く	648
+looked	长得		見える	見る	650
+beat	拍点		鼓動	打つ	653
+careful	小心		注意	注意深い	654
+date	日期		デート	日取り	660
+seeing	看到		会う	見る	661
+fall	秋天	掉落	秋	落ちる	662
+given	授	给	名前		663
+fault	不是	毛病	あら	せい	665
+takes	照		乗る	取る	667
+loved	爱		愛	愛する	671
+calm	安	平静	穏やか		674
+wonderful	精彩	美妙	素晴らしい		675
+turned	轮到	转	する	曲がる	677
+learn	学	学习	学ぶ		680
+early	早起	早	早起き	早い	683
+clean	干净		清潔	綺麗	685
+piece	一块		駒	一片	686
+throw	抛射	扔	投げる		688
+wonder	奇迹		奇跡	驚異	692
+speaking	讲	说话	話す		694
+darling	宝宝		赤ちゃん	ダーリン	696
+eye	眼	眼睛	目		700
+quick	快捷	快	早い	素早い	701
+moving	搬	感人	引っ越す	動く	702
+figure	身材		スタイル	数字	703
+state	州		国家	州	704
+strong	强壮	强	強い		705
+amazing	了不起		驚くべき	すごい	708
+weird	怪气		不気味	変	713
+report	报告		レポート	報告	716
+chief	冠冕		主な	主要	721
+general	一般		一般に	一般的	724
+pain	痛苦	疼痛	痛み		725
+decided	决定			決める	727
+pass	通过		受かる	通る	729
+officer	军官		士官	警官	732
+wake	唤醒	叫醒	起こす		734
+worse	变坏	糟糕	下向く	悪い	735
+court	法院		法廷	裁判所	740
+building	建筑	大楼	建物		741
+during	之际	中	中	間	743
+marry	嫁	结婚	嫁ぐ		747
+dark	黑暗	暗	暗闇	暗い	750
+system	系	系统	システム		752
+born	出生		生まれ	生まれる	764
+definitely	一定		断然	絶対	768
+lying	谎	撒谎	嘘		773
+train	车	火车	車	電車	775
+christmas	圣诞	圣诞节	クリスマス		781
+expect	预期		期す	期待	785
+terrible	可怕	糟糕	恐ろしい	ひどい	787
+broke		打破	金がない		793
+forever	永	永远	いつまでも		796
+thinks	认为		考える	思う	800
+message	消息	信息	メッセージ		801
+entire	整	整个	没頭	全部	802
+talked	谈	说话	話す		805
+rock	摇晃	摇滚乐	揺れる	ロック	807
+middle	中央	中间	真ん中		810
+paid	付	支付	給料	払う	812
+spend	花		過ごす	使う	818
+bill	比尔	账单	ビル	請求書	823
+lead	引脚	导致	鉛	リード	826
+finished	做完		終える	終わる	828
+space	空间		宇宙	空間	837
+test	考	测试	テスト		838
+group	小组	组	グループ		840
+join	加入		参加	加わる	844
+forgot	忘	忘记	忘れる		848
+force	逼	力量	力		849
+short	短		短	短い	850
+ground	地面	地上	地面	地上	858
+american	美国	美国人	アメリカ	アメリカ人	859
+area	域	地区	地域		861
+paper	论文	纸	紙		870
+boat	船		ボート	船	872
+fish	钓鱼	鱼	魚		876
+crying	哭		泣き	泣く	880
+fell	掉		倒す	落ちる	884
+interested	兴趣	感兴趣	興味		887
+sea	大海	海	海		890
+major	主修	专业	主要		895
+stick	粘贴	棍子	張る	棒	896
+offer	提供		与える	提供	897
+personal	私人	个人	個人的		900
+list	列出	列表	傾ける	リスト	910
+brain	脑瓜	大脑	脳		912
+fix	搞定	修理	直す		913
+bastard	坏蛋	混蛋	野郎		914
+proud	傲	自豪	誇り		915
+service	客服	服务	サービス		917
+forward	向前		転送	前進	919
+agent	代理人		代理人	エージェント	926
+mary	圣母玛利亚	玛丽	マリア		930
+scene	场面		現場	シーン	932
+ice	冰淇淋	冰	アイス	氷	939
+feels	感觉		手触り	感じる	942
+drunk	醉酒		酔う	酔っ払い	946
+share	分享		分け前	シェア	947
+within	内	之内	以内		949
+smell	味	味道	香り	匂い	955
+broken	碎	坏掉	失恋		956
+mum			母ちゃん	お母さん	957
+starting	开始		始まり	始める	960
+third	三次		三度	第三	964
+window	窗	窗户	窓		969
+moved	搬	移动	運動		973
+prove	踢馆	证明	証す		974
+private	私人		私立	プライベート	975
+wall	堵	墙	壁		976
+position	地位	职位	地位	位置	978
+realize	意识到		悟る	知る	980
+besides	此外		なおかつ	それに	999
+carry	提	带	運ぶ		1005
+upset	不是滋味	心烦	乱れる		1008
+evil	邪	恶	悪	邪悪	1013
+appreciate	欣赏	感激	楽しむ		1026
+cat	哈基米	猫	猫		1027
+congratulations	祝贺	恭喜	おめでとう		1030
+sleeping	睡觉		寝	寝る	1039
+beginning	开首	开始	当初	始め	1044
+north	北方	北	北		1056
+mrs	太太		夫人	さん	1057
+bear	耐	熊	熊		1063
+board	板	木板	板	ボード	1064
+grab	揪住	抓住	つかむ		1065
+magic	魔术		手品	魔法	1068
+support	支持		支持	サポート	1069
+rules	规则		規則	ルール	1070
+seconds	秒		二次	秒	1078
+victim	受害者		犠牲者	被害者	1083
+bus	巴士	公共汽车	バス		1089
+search	搜查	搜索	探す		1092
+dreams	梦想	梦	夢		1094
+holding	握	拿	持つ		1096
+jump	跳		跳ねる	ジャンプ	1102
+owe	亏欠	欠	負う		1106
+worst	坏	糟糕	最悪		1109
+aunt	舅母	阿姨	叔母		1111
+fat	长胖	胖	太った		1115
+passed	通过		合格	通る	1116
+escape	逃	逃跑	逃げ	逃げる	1122
+turns	轮到		する	なる	1126
+grand	盛大		盛大	雄大	1131
+nervous	紧张		神経質	ナーバス	1134
+bother	烦	打扰	傷める	迷惑をかける	1142
+blame	怪		責め	責める	1145
+drugs	毒品		麻薬	薬物	1147
+rings	圈		鳴る	指輪	1149
+mission	使命	任务	使命	任務	1150
+named	取名	名叫	名	という	1151
+heaven	天堂		天	天国	1152
+race	人种	赛跑	レース		1155
+risk	风险		危険	リスク	1156
+further	进一步		進める	もっと	1158
+learned	学会		学習	覚える	1163
+price	价格		価格	値段	1164
+arrived	来到	到达	来る		1165
+favor	恩惠		賛成	好意	1171
+played	踢	玩	遊ぶ		1172
+notice	通知		通知	気がつく	1173
+guard	卫兵		見張り	警備員	1177
+spot	点子		その場	場所	1179
+surprised	惊讶		驚き	びっくり	1180
+feelings	感觉		感じる	気持ち	1185
+battle	役	仗	戦い		1187
+allow	允	允许	許す		1191
+gay	屁精		華やか	ゲイ	1193
+department	部门		デパート	部門	1194
+guilty	有罪		後ろめたい	有罪	1195
+bell	贝尔	钟	ベル		1201
+hero	英	英雄	英雄		1204
+bigger	大		大きな	より大きい	1210
+low	低		垂れる	低い	1212
+helping	帮	帮助	助ける		1213
+closed	闭着		閉域	閉鎖	1215
+steal	偷去	偷	盗む		1220
+indeed	确实		なるほど	本当に	1227
+gas	瓦斯	气体	ガス		1228
+keeping	保持		続ける	保つ	1229
+energy	能源	能量	エネルギー		1230
+pregnant	孕	怀孕	身重	妊娠中	1231
+writing	写	写作	書く	文章	1240
+silly	愚蠢		くだらない	ばか	1247
+throat	喉	喉咙	喉		1250
+lock	锁		錠	鍵	1255
+above	之上		何より	上	1257
+hiding	躲		隠し	隠す	1258
+stole		偷	ストール		1272
+double	倍	两倍	ダブル		1279
+cost	代价	花费	費用		1282
+memory	记性	记忆	記憶		1285
+bathroom	浴室	卫生间	トイレ		1292
+animals	兽类	动物	動物		1303
+flight	航班		便	フライト	1304
+client	客户		依頼人	クライアント	1308
+bomb	原子弹	炸弹	爆弾		1309
+ridiculous	可笑		ばか	ばかばかしい	1320
+simply	根本	只是	単に		1321
+showed	展示		表す	見せる	1324
+hoping	愿	希望	願	期待	1332
+bird	鸟儿	鸟	鳥		1334
+asleep	熟睡		寝込み	寝入る	1338
+beauty	美貌		美	美しさ	1339
+driver	司机		運転	運転手	1340
+rain	下雨	雨	雨		1342
+large	大型	大	大きな		1344
+deserve	应有	应得	値する		1346
+consider	寻思	考虑	考える		1351
+plenty	优裕		十分	たくさん	1355
+willing	将	愿意	遺言	喜んで	1356
+pants	吁吁	裤子	弾む	ズボン	1357
+sweetheart	情侣	甜心	恋人		1358
+skin	皮肤		肌	皮膚	1359
+excellent	秀	优秀	上等	優れた	1360
+responsible	有肩膀	负责	責任を持つ		1367
+military	军方		軍事上	軍事的	1368
+common	共同	常见	共通	一般的	1371
+walked	走		歩き	歩く	1376
+drug	毒品		薬物	薬	1381
+although	虽	虽然	にもかかわらず	けれど	1386
+lights	灯		電気	明かり	1388
+flying	飞		飛んで	飛ぶ	1389
+dick	迪克	鸡巴	何		1390
+corner	角落		角	かど	1397
+correct	是	正确	はい	正しい	1402
+cars	汽车		自動車	車	1407
+several	好几	几个	いくつか		1411
+leader	领袖	领导者	リーダー		1414
+leaves	树叶		木の葉	葉	1415
+blind	盲目	瞎	盲目	目の不自由	1419
+cup	杯	杯子	杯	カップ	1421
+lies	说谎	谎言	嘘		1426
+stories	故事		物語	話	1431
+advice	忠告	建议	忠告	助言	1433
+rule	条规	规则	規則		1437
+states	美国	州	合衆国	州	1448
+tape	卷带	磁带	テープ		1454
+powerful	有力	强	強力	強い	1456
+manager	经理		支配人	マネージャー	1459
+national	国立		国民的	国家的	1463
+career	生涯	事业	経歴	キャリア	1464
+biggest	大		大きな	最大	1469
+plays	弹	玩	弾く	劇	1470
+natural	天然	自然	自然		1471
+dancing	跳舞		踊る	ダンス	1472
+among	当中	之中	中には	間	1478
+operation	手术		手術	実施	1480
+towards	向		に対する	に向けて	1486
+dropped	下降	掉	落ちる		1488
+lied	谎	说谎	嘘		1490
+breathe	呼吸		つく	息をする	1493
+loud	响		派手	うるさい	1496
+nearly	差不多	几乎	ほとんど		1499
+dressed	穿着	服	ドレス		1504
+coach	教练		もむ	コーチ	1507
+planning	打算	计划	つもり	計画	1508
+noticed	通知	发现	通知		1511
+fantastic	奇异		幻想的	素敵	1512
+serve	服	服务	盛る	出す	1514
+ideas	主意		考え	アイデア	1515
+soldiers	兵	士兵	兵	兵士	1520
+prepared	预备	准备	設ける		1527
+criminal	犯人	罪犯	犯人	犯罪者	1536
+chinese	中国	中文	中国	中国語	1538
+feed	喂		餌	与える	1545
+nurse	护士		看護婦	看護師	1546
+fake	赝品	假	偽物		1548
+records	记录		レコード	記録	1549
+oil	石油	油	石油	油	1553
+suicide	自杀式	自杀	自殺		1554
+belong	属于		属する	所属	1555
+forgotten	忘	遗忘	忘れる		1559
+original	最初	原	原本	オリジナル	1561
+concerned	忧心		関心	心配	1564
+credit	信用		カード	クレジット	1565
+invited	邀	邀请	誘う		1567
+discuss	论	讨论	議論	話し合う	1568
+view	看法		眺め	意見	1571
+fill	满	填	満ちる		1576
+brown	布朗	棕色	ブラウン	茶色	1584
+heads	头		首	頭	1586
+audience	听众	观众	聴衆	観客	1587
+pretend	装作		演ずる	振りをする	1589
+guest	客人		客	ゲスト	1595
+pieces	块		びりびり	切れ	1596
+dry	乾	干	乾燥	乾いた	1597
+female	女		雌	女性	1602
+release	释放		放す	発売	1603
+pray	祈祷		祈り	祈る	1606
+unfortunately	可惜		あいにく	残念ながら	1607
+balls	球		玉	ボール	1608
+ended	结束		終	終わる	1610
+prepare	预备	准备	設ける	備える	1612
+program	节目	程序	番組	プログラム	1617
+heat	热气	热	暑さ	熱	1618
+stolen	偷去	偷	盗む		1621
+aware	发觉	意识到	気付く		1623
+matters	事情		件	こと	1627
+lift	举起		上げる	持ち上げる	1628
+cream	奶油		アイス	クリーム	1632
+total	总数		総計	合計	1639
+birth	降生		産	誕生	1643
+nuts	坚果		木の実	ナッツ	1648
+tie	系	系上	ネクタイ		1654
+ugly	媸	丑	醜い		1660
+england	英国	英格兰	イギリス	イングランド	1667
+falling	掉下		低下	落ちる	1677
+suggest	倡议	建议	勧める		1680
+distance	距	距离	距離		1682
+thousands	数以千计		千	数千	1686
+sword	佩剑	剑	刀	剣	1688
+weak	虚弱	弱	弱い		1690
+lonely	孤独	孤单	寂しい		1692
+happiness	幸福		幸福	幸せ	1693
+tiny	细小		ちっちゃい	小さい	1695
+pool	凼子	游泳池	プール		1697
+forced	强迫		無理	強制的	1699
+settle	了结		一定	解決	1700
+weight	重量		体重	重さ	1702
+ancient	古老		古い	古代	1715
+staff	杖	人员	スタッフ		1719
+fan	扇	粉丝	ファン		1722
+ordered	订	叫	注文		1730
+alarm	警报		警報	アラーム	1732
+member	会员	成员	会員	メンバー	1733
+spanish	西班牙	西班牙语	スペイン	スペイン語	1737
+model	模型		模型	モデル	1742
+easily	动辄		あっさり	難なく	1748
+based	基	基础	基地	基	1750
+fingers	手指		手指	指	1755
+harm	损害		損なう	害	1760
+spare	饶了	空闲	惜しむ	予備	1768
+speech	演说	言	演説	スピーチ	1769
+bright	明朗	明亮	明朗	明るい	1776
+paint	粉刷	油漆	塗る		1780
+post	邮局		郵便局	投稿	1784
+sugar	糖		糖	砂糖	1785
+streets	街道		街	通り	1787
+damage	损害		被害	損害	1788
+wet	淋雨	湿	濡らす	濡れる	1794
+safety	安全		安否	安全	1800
+returned	回来		返し	帰る	1801
+showing	露出		上映	見せる	1805
+drinks	喝	饮料	飲み物		1811
+journey	旅行		行	旅	1816
+thoughts	思想		思想	考え	1820
+football	足球		フットボール	サッカー	1824
+ruined	毁		壊す	台無し	1828
+gate	门口	门	門		1829
+spread	传播		広がり	広がる	1831
+japanese	日本	日语	日本	日本語	1833
+cheese	乳酪	奶酪	チーズ		1837
+personally	亲眼		私	個人的	1847
+exciting	激动		興奮	エキサイティング	1850
+eggs	蛋	鸡蛋	卵		1857
+regret	悔	后悔	後悔		1859
+lover	情人		愛人	恋人	1861
+mood	心情		機嫌	気分	1869
+points	点点	分	ポイント		1873
+connection	关联		関連	接続	1881
+painting	粉刷	画	描く	絵	1885
+rush	灯心草		ラッシュ	急いで	1888
+foreign	外语	外国	外国語	外国	1889
+rough	粗糙		ざらざら	粗い	1890
+obvious	明显		明白	明らか	1900
+parts	部分		部品	部分	1906
+university	大学		大	大学	1908
+cases	案件		場合	ケース	1913
+ruin	弄坏		壊す	台無し	1914
+memories	回忆		物覚え	思い出	1917
+ocean	海洋		海	海洋	1922
+dna	脱氧核糖核酸		デオキシリボ核酸	ＤＮＡ	1923
+planned	打算		つもり	計画	1933
+boring	无聊		退屈	つまらない	1935
+victims	受害者		被災者	被害者	1936
+bless	佑	保佑	利益	祝福	1940
+crash	崩盘		暴落	衝突	1944
+lower	低		低下	下げる	1946
+defense	辩方		防衛	防御	1950
+shape	外形	形状	体調	形	1955
+invite	邀	邀请	誘う	招待	1961
+fortune	运道		財産	運	1962
+avoid	避	避免	避ける		1964
+higher	高等		高等	高い	1966
+familiar	熟络		詳しい	慣れた	1967
+burning	燃		焦げ	燃える	1969
+woods	树林		森林	木	1980
+scare	唬	吓	脅かす		1982
+pleased	满意		ください	嬉しい	1983
+player	球员	玩家	選手	プレイヤー	1986
+repeat	重演	重复	繰り返す		1990
+suck	吮吸	吸	吸う		1994
+particular	细节		うるさい	特定	1999
+attacked	攻	攻击	攻撃		2003
+hired	雇		借り上げる	雇われ	2005
+site	场地	工地	サイト		2006
+guests	客人		客	お客さん	2010
+pity	哀怜	可惜	哀れむ	哀れみ	2015
+ashamed	羞	惭愧	恥ずかしい		2017
+assume	摆出	假定	出る		2018
+rise	上升		上がり	上がる	2020
+fixed	搞定	固定	一定		2021
+jury	评审团		ジュリー	陪審	2029
+positive	积极		陽性	ポジティブ	2031
+grant	发给		授ける	与える	2040
+saving	拯救		助ける	節約	2041
+fought	战斗	打	戦闘	戦い	2043
+meal	顿	饭	食事		2044
+changing	变化	改变	変化	変える	2047
+offered	提供		申し出	提供	2051
+regular	固定	定期	レギュラー	定期的	2052
+grave	严重	坟墓	墓		2057
+role	角色		役	役割	2059
+faces	面向		向かう	顔	2062
+becomes	变得		似合う	なる	2063
+tall	高		高い	背が高い	2066
+affair	事情		事件	浮気	2068
+golden	金		金髪	ゴールデン	2076
+watched	观看	看	見る		2078
+plate	盘	盘子	皿		2084
+clever	聪明		利口	賢い	2087
+headed	头		首	行く	2101
+mystery	神秘		神秘	謎	2105
+sat	坐		座	座る	2107
+indian	印度人		インディアン	インド人	2112
+terms	学期		間柄	条件	2114
+nation	国家		国民	国	2128
+source	源		源	出所	2129
+below	下面	下	以下	下	2140
+advantage	实利	优势	利点		2147
+spell	拼	拼写	綴る		2155
+wood	木材	木头	ウッド	木	2157
+vacation	暑假	假期	夏休み	休暇	2163
+modern	新潮		近代的	現代的	2167
+license	执照		免許証	免許	2176
+moves	移		動かす	動く	2180
+gods	神		神様	神	2183
+central	中央		セントラル	中心的	2185
+union	盟	工会	組合		2186
+hearts	心脏	心	ハート		2193
+smells	臭	味道	匂いがする		2206
+hook	搭钩		凝る	フック	2210
+beating			ときめき	鼓動	2211
+passing	流逝		経つ	通過	2223
+chatter	唠唠叨叨		しゃべる	おしゃべり	2224
+suffering	遭受		苦しむ	苦しみ	2226
+guards	卫兵		見張り	警備員	2230
+remove	除		抜く	取る	2234
+performance	表演		演奏	パフォーマンス	2236
+edge	边缘		刃	端	2256
+former	前者		前者	元	2262
+holiday	节日	休假	休日	休暇	2263
+riding	骑		乗せる	乗り	2264
+hundreds	百		百	何百	2266
+appears	出现		思われる	見える	2271
+arrive	来到	到达	来る	着く	2272
+tip	茶钱	小费	チップ		2276
+fail	不及格	失败	落ちる		2277
+bride	新娘		嫁	花嫁	2278
+claim	开票		請求	主張	2281
+flower	朵	花	花		2284
+loving	爱情	爱	愛する		2289
+directly	迎面		まともに	直接	2294
+thou	汝		その方	汝	2301
+intelligence	智慧		知性	知能	2307
+popular	流行	受欢迎	人気のある		2311
+escaped	逃	逃跑	脱走	逃げ	2312
+fallen	秋天	掉	秋		2321
+stranger	陌生人		よそ者	他人	2322
+presence	面前		面前	存在	2323
+therefore	所以		それゆえに	したがって	2327
+wise	明	明智	賢明	賢い	2331
+smoking	吸烟		吸う	喫煙	2335
+rooms	房	房间	部屋		2341
+coast	岸	海岸	海岸		2342
+material	材料		生地	素材	2344
+considered	寻思	考虑	考える		2348
+steps	步		段	歩	2351
+cow	牛		雌牛	牛	2355
+files	案	文件	ファイル		2356
+hung	绞死	挂	下げる	つる	2360
+ordinary	平凡	普通	平凡	普通	2362
+eve	夏娃	前夕	イブ		2364
+houses	房屋	房子	家屋	家	2366
+creature	动物	生物	動物	生き物	2370
+series	系列		一連	シリーズ	2391
+sale	销势		売り	セール	2397
+spoken	说		話す	口語	2400
+armed	手臂		腕	武装	2401
+grade	年级		級	学年	2404
+juice	汁	果汁	ジュース		2405
+solution	解决办法		解決	解決策	2408
+talks	谈话	说话	おしゃべり	話す	2417
+effort	周章	努力	努力		2424
+pot	锅		ポット	鍋	2426
+stairs	梯		階	階段	2441
+campaign	竞选活动		選挙運動	運動	2442
+moments	一会儿		ちょっと	とき	2446
+mass	质量		ミサ	大量	2448
+alien	外星	外星人	宇宙人		2449
+helps	助	帮助	助ける		2451
+route	路程	路	ルート		2452
+nasty	豺狼虎豹		残虐	嫌	2455
+rocks	摇晃	岩石	揺れる	岩	2458
+rude	粗		無礼	失礼	2460
+merry	作乐		メリー	陽気	2466
+closing	关		閉まり	閉まる	2469
+leading	领导		有数	指導的	2480
+friendly	友好		親切	友好的	2481
+charming	迷人		魅力	魅力的	2486
+spending	花		過ごす	使う	2489
+sharp	尖尖	锋利	鋭い		2492
+negative	消极	负面	否定的		2509
+screen	幕	屏幕	上映	画面	2510
+similar	相似		に似て	類似	2514
+understanding	明白	理解	理解		2515
+sons	子	儿子	息子		2536
+estate	田产		屋敷	不動産	2537
+device	装置		装置	デバイス	2541
+troops	军队		軍隊	部隊	2542
+hug	抱	拥抱	ハグ		2543
+movement	动作		運動	動き	2545
+alcohol	八加一	酒精	アルコール		2553
+clients	顾客		依頼人	クライアント	2555
+provide	备办	提供	与える		2557
+previously	从前		かねて	以前	2568
+normally	通常		普段	通常	2582
+hitting			打球	殴る	2598
+border	境	边界	国境		2605
+confidence	信心		確信	自信	2609
+actual	实际		実は	実際	2613
+theater	剧场	剧院	劇場		2633
+opposite	相反		向かい	反対	2640
+stands	站起	站	立つ		2642
+chat	聊天		話す	おしゃべり	2644
+slip	失足	滑倒	落ち		2648
+settled	了结	定居	落ち着いた		2650
+panic	恐慌		慌てる	パニック	2660
+minds	精神		精神	心	2661
+saint	圣徒		サン	聖人	2672
+task	任务		仕事	課題	2674
+district	区		地方	地区	2678
+naturally	自	自然	自然	当然	2683
+useful	有用		有用	役に立つ	2684
+cutting	伤口		刈	切る	2687
+kissed	吻	亲吻	キス		2688
+chick	小鸡		ひな	ひよこ	2699
+disaster	灾难		惨事	災害	2701
+online	网上	在线	オンライン		2703
+perform	协奏	表演	行う		2708
+identity	身份		身元	アイデンティティ	2713
+advance	提前	推进	早まる	前進	2722
+hunter	猎人		猟師	ハンター	2726
+swing	挥杆		振り	スイング	2729
+drew	画画	画	描く		2732
+dirt	污秽	污垢	汚れ		2733
+hits	命中		叩く	ヒット	2736
+threatened	威胁		脅かす	脅す	2740
+stays	留		宿る	滞在	2744
+unique	独一无二		個性的	ユニーク	2749
+duke	公		公	公爵	2752
+approaching	来临		来る	接近	2766
+loan	贷款		貸す	ローン	2768
+struggle	斗争		闘争	戦い	2769
+jumped	跳		飛び	ジャンプ	2772
+swimming	游泳		泳ぎ	水泳	2779
+daily	日常	每日	日常	毎日	2780
+bound	必定		境する	はず	2785
+guide	指导	导游	導く	ガイド	2788
+cheer	喝采		喝采	応援	2798
+punishment	惩罚		刑罰	罰	2803
+fever	烧		フィーバー	熱	2807
+bowl	碗		碗	お椀	2815
+dollar	刀乐	美元	ドル		2822
+unknown	未知		未知	不明	2830
+adult	大人	成人	大人		2833
+frightened	吓		カチカチ	怖い	2835
+steady	稳		着実	安定した	2837
+package	包裹		荷物	小包	2846
+trained	车	训练	車		2847
+boots	靴	靴子	ブーツ		2849
+possibility	可能	可能性	可能性		2850
+express	表达		急行	表す	2856
+lion	狮	狮子	ライオン		2860
+refused	拒	拒绝	断る		2862
+shine	亮	发光	輝く		2863
+customer	客	顾客	顧客		2881
+considering	考虑		割に	考える	2885
+flag	旗	旗子	国旗	旗	2889
+creatures	动物		動物	生物	2893
+nuclear	核		核兵器	核	2894
+degrees	度		度	程度	2902
+favour	亲切		親切	お願い	2903
+network	网络		ネット	ネットワーク	2905
+version	版本		版	バージョン	2907
+diamond	钻石		ダイヤ	ダイヤモンド	2911
+anytime	总是	随时	いつでも		2917
+tunnel	隧	隧道	トンネル		2941
+sweat	汗水	汗	汗		2945
+afterwards	后来		後	後で	2958
+kitty	猫咪		にゃんにゃ	子猫	2963
+imagination	想象力		想像	想像力	2982
+kissing	吻	亲吻	キス		2984
+tax	捐税	税	税金		2986
+classic	古典		古典	定番	2992
+selfish	自私		わがまま	身勝手	2993
+skull	脑壳	头骨	頭骨		2994
+survived	生存	幸存	生き残る		2998
+bills	比尔		ビル	請求書	3001
+therapy	疗法		作業療法	療法	3002
+describe	言喻	描述	写す		3010
+servant	仆	仆人	奴	召使	3018
+bible			バイブル	聖書	3021
+financial	金融		金融	財政的	3030
+script	剧本		シナリオ	脚本	3039
+brand	品牌	牌子	銘柄		3040
+rabbit	兔	兔子	うさぎ		3050
+sacred	神圣不可侵犯	神圣	貴い		3063
+pretending	假装		偽る	振り	3065
+division	除法		分け	部	3074
+valuable	值钱	有价值	貴重		3081
+motion	运动		動	動き	3084
+seal	印章		判	印鑑	3090
+struck	罢工	打	ぶつ		3095
+players	球员		選手	プレイヤー	3101
+charged	罪名		料金	請求	3102
+begging	讨饭		ねだる	物乞い	3103
+clinic	诊所		医院	クリニック	3122
+greetings	奉迎		迎える	挨拶	3123
+neighbors	搭街坊	邻居	なる	隣人	3124
+generous	大方		寛大	気前がいい	3129
+smiling	微笑		微笑	笑顔	3137
+product	产品		新製品	製品	3140
+presents	礼物		贈り物	プレゼント	3144
+temperature	温度		気温	温度	3156
+waves	浪	波浪	波		3157
+equal	平等		平等	等しい	3163
+related	有缘		有縁	関係	3167
+tracks	轨道		軌道	線路	3171
+spirits	精神		意気	霊	3176
+doorbell	门铃		ベル	呼び鈴	3181
+worries	烦恼	担心	悩み	心配	3182
+traitor	二鬼子	叛徒	裏切り者		3188
+costume	品服		仮装	衣装	3199
+injured	受伤		怪我	けがをした	3201
+pet	宠儿	宠物	ペット		3204
+filthy	龌浊		不潔	汚い	3212
+visiting	游览		訪れる	訪問	3213
+jews	犹太	犹太人	ユダヤ	ユダヤ人	3214
+affairs	事务		こと	事情	3221
+thick	厚		分厚い	厚い	3222
+basic	基本		基本	基本的	3224
+cliff	山崖	悬崖	崖		3227
+western	西部片	西方	西欧	西洋	3231
+ease	缓和		崩す	楽	3233
+placed	地方	放	場所		3249
+replace	代替		かえる	交換	3254
+guilt	疚		有罪	罪悪感	3258
+smaller	小		小さな	より小さい	3266
+determined	定出	决心	突き止める	決める	3267
+hail	冰雹		あられ	雹	3269
+wrap	包		詰める	包む	3276
+reasonable	合理		手ごろ	妥当	3279
+trunk	箱	树干	トランク		3280
+homes		家	ホームズ	家	3281
+beings			ある	存在	3289
+bishop	主教		主教	司教	3290
+dealer	业者		業者	ディーラー	3291
+wounds	伤口		傷口	傷	3294
+drank	喝		飲	飲む	3298
+benefit	好处		利益	恩恵	3302
+boxes	箱	箱子	箱		3311
+thus	因此		ため	こうして	3312
+strangers	陌生人		よそ者	他人	3326
+mouse	滑鼠	老鼠	マウス	ねずみ	3327
+heroes	英雄好汉	英雄	勇者	ヒーロー	3330
+shelter	隐藏处		凌ぎ場	避難所	3348
+holes	洞		洞	穴	3351
+lend	出借	借给	貸す		3354
+figures	人士	人物	数字		3356
+buzzing	嗡嗡		丸刈り	ぶんぶん	3361
+hopes	蹦跳	希望	跳ねる	希望	3382
+tattoo	刺青	文身	タトゥー		3383
+mistaken	搞错		間違え	間違い	3389
+uncomfortable	不舒适		違和感	不愉快	3393
+greek		希腊语	ギリシャ語		3400
+merely	只是		ただ	単に	3401
+personality	个性		個性	性格	3410
+pope	教皇		法王	教皇	3416
+impact	影响层面		インパクト	影響	3426
+host	主人		主人	ホスト	3429
+patrol	巡弋		哨戒	パトロール	3432
+occasion	场合		その場	場合	3437
+sets	下山		沈む	セット	3438
+pulse	脉搏		脈	脈拍	3439
+invented	编造	发明	作る		3441
+complain	抱怨		こぼす	文句を言う	3451
+claims	开票		請求	主張	3455
+countries	国家		国家	国	3462
+fantasy	奇幻		空想	ファンタジー	3470
+hammer	榔头	锤子	ハンマー		3473
+dishes	碟	盘子	お皿		3481
+fools	傻子		愚か者	ばか	3486
+previous	从前		先	前	3489
+sales	销售		売り上げ	販売	3494
+deaf	耳聋		黙殺	耳が聞こえない	3502
+clown	小丑		道化	ピエロ	3506
+cheated	行骗	作弊	騙す		3512
+oxygen	氧	氧气	酸素		3525
+minor	未成年者		未成年	ちょっとした	3529
+lovers	有情人	恋人	好き同士	恋人	3533
+chips	碎片	晶片	チップ		3540
+intense	激烈		猛烈	激しい	3541
+gambling	博	赌博	ギャンブル		3548
+investigate	追究	查	調べる		3553
+marrying	嫁	结婚	嫁ぐ		3558
+stretch	伸长		延びる	ストレッチ	3561
+bush	灌木		ブッシュ	茂み	3562
+dates	日期		デーツ	日付	3563
+tastes	味道		風味	味	3569
+bottles	瓶	瓶子	ボトル		3571
+meanwhile	在此之际	与此同时	そうこうしているうちに		3574
+grabbed	揪住	抓	つかむ		3576
+beats	拍点	拍子	鼓動		3590
+judges	评判		判断	審査員	3597
+engineer	工程师		技師	エンジニア	3602
+punished	制裁	惩罚	制裁		3619
+lightning	闪电		雷	稲妻	3620
+shell	贝壳	壳	殻		3622
+exhausted	力竭	疲惫	くたくた		3630
+studied	学	学习	勉強		3632
+investigating	追究	调查	調べる		3637
+liver	肝脏		肝	肝臓	3653
+jazz	爵士	爵士乐	ジャズ		3658
+obey	遵	听从	従う		3664
+remote	边鄙		人里離れた	遠い	3666
+helpful	有帮助		有益	役に立つ	3680
+passes	通过		受かる	合格	3684
+choices	选择		選択	選択肢	3687
+fighter	战斗机		ファイト	戦闘機	3696
+highway	公路		道路	ハイウェイ	3697
+diet	国会	饮食	ダイエット		3700
+widow	未亡人	寡妇	未亡人		3703
+philip	斐理伯	菲利普	十二		3705
+moral	寓意	道德	道徳的		3706
+award	授予		受賞	賞	3708
+active	活跃		積極的	活動的	3716
+drives	驾驶		打つ	ドライブ	3734
+troubles	麻烦		悩み	トラブル	3739
+painted	粉刷	画	塗る		3742
+dressing	打扮		服装	身支度	3753
+attached	附件	附上	添付ファイル	添付	3754
+punish	制裁		制裁	罰する	3757
+eternal	永世		不変	永遠	3758
+characters	字	人物	登場人物		3764
+cooked	煮		炊く	料理	3765
+dreamed	梦想	做梦	夢		3768
+images	图像		イメージ	画像	3778
+propose	提议		提議	提案	3791
+relatives	戚	亲戚	親戚		3799
+review	复习		復習	見直し	3806
+disturb	干扰	打扰	妨げる		3815
+upper	三军		三軍	上	3828
+visitors	访客		訪客	訪問者	3839
+appeal	求助		求め	訴える	3850
+praise	赞		賛	褒める	3858
+branch	分叉	树枝	分かれる	枝	3866
+beans	豆子		大豆	豆	3871
+muscle	肌肉		筋	筋肉	3873
+blonde	金发碧眼		金髪碧眼	ブロンド	3879
+stroke	抚摩		撫でる	脳卒中	3888
+shaking	摇动		揺る	揺れ	3891
+symbol	符号	象征	シンボル		3899
+pile	堆		山積み	山	3904
+soda	苏打	汽水	ソーダ		3906
+checks	支票		小切手	チェック	3907
+bears	耐	熊	熊		3908
+magnificent	华美		壮大	素晴らしい	3916
+pan	锅		鍋	フライパン	3922
+potatoes	土豆		芋	じゃがいも	3930
+native	母语	本地人	母語		3933
+poetry	诗		漢詩	詩	3936
+anxious	焦虑		悩ましげ	心配	3945
+payment	付款		払い	支払い	3960
+russians	俄语	俄罗斯人	ロシア語		3965
+squeeze	塞		詰める	絞り	3967
+magical	神奇		手品	魔法	3968
+admire	佩服		偲ぶ	頭が下がる	3970
+burden	累赘	负担	負担		3975
+manner	方式		態度	やり方	3977
+mount	装潢		またがる	山	3981
+visited	参观	访问	参観	訪れる	3985
+cinema	影院	电影院	映画	映画館	3988
+abandon	放弃		振る	断念	3996
+korea	棒国	韩国	韓国		4008
+baker	烘		焼く	パン屋	4015
+description	描述		表現	説明	4018
+badge	像章	徽章	バッジ		4019
+measure	措施		尺度	対策	4020
+function	函数	功能	機能		4022
+foundation	基金会		財団	基礎	4025
+labor	劳工	劳动	労働		4026
+proved	踢馆	证明	証す		4030
+log	集材	登录	丸太	ログ	4032
+weed	我们	除草	雑草		4040
+farmer	农夫		農夫	農家	4053
+sticks	粘贴		張る	棒	4066
+searched	搜查	搜索	捜索		4067
+bothered	烦		傷める	面倒	4070
+basis	根		根拠	基礎	4072
+manners	礼貌		作法	マナー	4073
+recover	休养生息	康复	治る		4074
+item	商品		品物	アイテム	4078
+affect	影响		関わる	影響を及ぼす	4085
+patch	帄		仲直り	パッチ	4087
+provided	备办	提供	与える		4090
+fires	火		火	火事	4095
+suggested	倡议	建议	勧める		4108
+delighted	欣幸		大喜び	嬉しい	4109
+prosecutor	检控官		原告	検事	4114
+finest	良好		立派	最高	4120
+valentine		情人节	バレンタイン		4123
+illness	病		病	病気	4130
+largest	大型		大きな	最大	4135
+washing	洗		洗濯物	洗濯	4136
+damaged	损伤	损坏	損傷	破損	4160
+height	身高		身長	高さ	4162
+suitcase	手提箱	行李箱	スーツケース		4166
+chemical	化学		化学的	化学薬品	4167
+preparing	预备	准备	設ける		4168
+chirping	叽叽喳喳		声	チュンチュン	4172
+phase	阶段		局面	段階	4174
+lame	跛足		寒い	ダサい	4178
+temper	性子		かん	気性	4187
+tested	测验		検査	試験	4195
+focused	焦点		焦点	集中	4206
+demons	鬼魅		鬼	悪魔	4210
+paintings	粉刷		描く	絵画	4223
+sober	清醒		渋い	素面	4224
+executive	主管人员		行政	重役	4241
+regarding	对于		には	に関して	4245
+technique	技巧		技巧	技術	4266
+backwards	向后		後戻り	後ろ向き	4274
+kidnapping	绑架		かどわかす	誘拐罪	4277
+massage	按摩		揉みほぐす	マッサージ	4282
+raising			提起	育てる	4283
+bacon	咸肉	培根	ベーコン		4292
+click	咔嗒	点击	クリック		4296
+burst	一阵		決壊	破裂	4298
+interfere	干涉		差し支える	妨げる	4300
+recovered	休养生息	恢复	治る		4304
+packing	收拾		詰める	荷造り	4307
+unfair	不公		不当	アンフェア	4311
+conduct	行为		行為	行動	4317
+sheet	被单	床单	シート		4319
+avenue	大路		並木道	通り	4321
+absurd	荒谬		無茶	ばか	4329
+potato	薯	土豆	ポテト		4330
+understands	懂		分かり	わかる	4331
+tag	签		鬼ごっこ	タグ	4336
+rumors	传闻	谣言	伝聞	噂	4361
+closely	密切		親しく	密接	4375
+root	根源	根	根		4385
+boot	长靴		トランク	ブーツ	4388
+conflict	冲突		紛争	衝突	4389
+laughed	笑		笑	笑う	4390
+cherry	樱桃		桜の木	さくらんぼ	4392
+concerns	事关		関心	懸念	4394
+unconscious	晕倒	不省人事	なる		4397
+fee	费		料	料金	4401
+holidays	节日		休日	休暇	4405
+raining	下雨		雨	雨降り	4406
+register	注册		レジ	登録	4409
+spoil	溺爱		甘やかす	台無し	4415
+explode	炸	爆炸	爆	爆発	4423
+immediate	直接		直に	早速	4424
+closest	关上		密接	最寄り	4429
+develop	显影		伸ばす	開発	4434
+splendid	光大		立派	素晴らしい	4441
+pillow	枕	枕头	枕		4457
+cart	马车		荷車	カート	4460
+nap	觉	小睡	昼寝		4461
+announce	宣布		言い渡す	公表	4464
+parked	公园	停	公園		4466
+masters	主人		主人	巨匠	4477
+approve	批准		許可	承認	4491
+servants	仆		奴	使用人	4503
+sheets	被单		シート	シーツ	4509
+homer	荷马			ホーマー	4512
+toes	到		には	足の指	4515
+rehearsal	排练		予行	リハーサル	4520
+scan	浏览		読み流す	スキャン	4523
+heroin	几号		粉	ヘロイン	4534
+gossip	讲闲话		扱う	噂話	4538
+humble	谦逊		粗末	謙虚	4539
+tissue	编		織る	ティッシュ	4544
+broad	博大		一面	広い	4554
+lit	燃	亮	灯	明るい	4557
+stare	发直	盯	見つめる		4563
+oath	誓约	宣誓	誓い		4576
+deposit	存放	存	預ける		4579
+lecture	讲演	讲座	講義		4586
+posted	邮局		郵便局	掲示	4587
+include	包含		含める	含む	4590
+assistance	帮助		助力	援助	4594
+determine	定出	决定	突き止める	決める	4596
+lamp	灯	盏	ランプ		4599
+practical	实际	实用	実用的		4600
+adorable	可爱		可愛	かわいい	4602
+personnel	人事		人事	人員	4608
+samples	样品		見本	サンプル	4611
+floating	飘	漂浮	浮かぶ		4618
+operator	作业员		交換手	オペレーター	4623
+acid	酸雨	酸性	酸性	酸	4637
+inn	衷		心	旅館	4642
+planted	植物	种	植物		4643
+oldest	老		古い	最古	4644
+breast	乳房		乳	胸	4645
+error	错误		過ち	エラー	4647
+sings	歌唱	唱	歌う		4653
+visitor	客人		客	訪問者	4655
+described	言喻	描述	写す		4657
+inches	吋	英寸	インチ		4659
+flame	火光	火焰	炎		4675
+medal	勋章		勲章	メダル	4676
+silk	丝	丝绸	絹		4677
+excuses	藉口	借口	言い訳		4688
+gum	牙床	口香糖	ガム		4692
+efforts			尽力	努力	4694
+application	应用		申込書	申請	4711
+scout	童子军		偵察	スカウト	4717
+crashed	崩盘		暴落	クラッシュ	4718
+keen	敏锐		鋭い	熱心	4719
+formed	表格	形成	用紙		4721
+aggressive	气势汹汹	咄咄逼人	攻撃的		4723
+significant	重要		大切	重要	4725
+drowned	溺水	淹死	溺れる		4735
+defeated	失败	打败	負ける		4743
+quote	报价	引用	見積書		4745
+bargain	还价		値切る	お買い得	4747
+speaker	扬声器		講演者	話し手	4749
+satan	魔王撒旦		悪魔	サタン	4751
+helmet	盔	安全帽	メット	ヘルメット	4752
+arrangements	布局		段取り	手配	4760
+assigned	分派	指派	割り当てる		4765
+mere		只是	単なる		4773
+dedicated	报国		収む	献身的	4783
+duties	责任		義務	職務	4796
+surprising	惊讶		驚き	驚くべき	4799
+cruise	巡游		航行	クルーズ	4802
+primary	浅析		予選	小学校	4803
+ally	盟友		同盟国	味方	4821
+dull	平淡		退屈	つまらない	4825
+cooperate	合作		助け合う	協力	4829
+kindness	好意		好意	親切心	4834
+claimed	开票		請求	主張	4844
+gallery	美术馆		美術館	ギャラリー	4854
+iraq	底格里斯	伊拉克	伊拉久		4857
+boarding	板		板	搭乗	4858
+improve	改进		改める	改善	4861
+kindly	和蔼		一種	親切	4869
+envy	羡慕		妬む	羨望	4879
+congress	国会		議会	国会	4893
+filling	充填		満ちる	詰め物	4896
+faint	幽幽	昏倒	気絶		4899
+tech		高科技	テック		4902
+forbid	不准	禁止	禁ずる		4907
+faced	脸		顔	直面	4910
+neat	楚楚		小奇麗	きちんと	4911
+handling	处理		扱う	扱い	4916
+goose	鹅		かり	がちょう	4917
+spots			ぶち	場所	4923
+communist	共产		共産	共産主義者	4927
+blank	无表情	空白	真っ白	白紙	4942
+slight	轻微		軽い	わずか	4948
+campus	校园		構内	キャンパス	4950
+genuine	真正		純粋	本物	4957
+doubts	疑问	怀疑	疑問	疑い	4960
+established	建立		落ち着いた	既成	4965
+attempted	企图	试图	試み		4966
+institute	学院		学院	研究所	4977
+compete	竞		争う	競う	4982
+compliment	恭维		褒める	褒め言葉	4983
+strictly	严加		厳に	厳密	4996

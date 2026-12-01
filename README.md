@@ -10,17 +10,17 @@ commercial use and modification are allowed, but **modified versions must be dis
 
 ## Files
 
-**Large files are release assets of [Release `data-2026-11-25b`](https://github.com/pilafbigking/ime-pivot-data/releases/tag/data-2026-11-25b)**
+**Large files are release assets of [Release `data-2026-12-01`](https://github.com/pilafbigking/ime-pivot-data/releases/tag/data-2026-12-01)**
 (to avoid bloating git history); small files live in the repository. This batch is the one shipped with the app: the sha256 of `pivot_lite.bin` and `pivot_full.sqlite`
 matches the files installed on the phone.
 
 | Location | File | Size | Contents |
 |---|---|---|---|
-| Release | `pivot_lite.bin` | 17.2 MB | 50k-tier binary (shipped with the keyboard): 68,262 entries / 51,565 Chinese headwords / 23,731 Japanese headwords (incl. 6,919 entries added by real-usage frequency, see `tables/bridges/usage_pairs.tsv`) |
-| Release | `pivot_full.sqlite.gz` | 38.8 MB | Full dictionary (SQLite, gzip, shipped with the host app): 200,000 entries / 200,000 senses / 275,810 inflections / 190,009 example sentences |
+| Release | `pivot_lite.bin` | 18.3 MB | 50k-tier binary (shipped with the keyboard): 75,208 entries (incl. entries added by real-usage frequency, see `tables/bridges/usage_pairs.tsv`, and whole-word fills from `tables/pairs/zh_wholeword_t7_2.tsv`) |
+| Release | `pivot_full.sqlite.gz` | 38.8 MB | Full dictionary (SQLite, gzip, shipped with the host app): 200,000 entries / 200,000 senses / 277,480 inflections / 188,831 example sentences |
 | Release | `pivot_candidates.tsv.gz` | 77.5 MB | **Source form**: 1,539,158 candidate pairs (TSV, gzip) |
 | Release | `pivot_refined.tsv.gz` | 30.4 MB | Refined results: both `pivot_lite` and `pivot_full` are built from this |
-| Repo | `examples/pivot_examples.tsv.gz` | 5.1 MB | Example-sentence cache: 190,009 sentences, each with its Tatoeba sentence id |
+| Repo | `examples/pivot_examples.tsv.gz` | 5.1 MB | Example-sentence cache: 188,831 sentences, each with its Tatoeba sentence id |
 | Repo | `tables/` | 224 KB | Small hand-made / derived build-input tables: `pairs/` (pairings), `bridges/` (English bridge keys), `overrides/` (manual review verdicts), `seed/` (business vocabulary) |
 | Repo | `zh-dict/` | ~5 MB | **Chinese input dictionary source** (50k-tier rime dictionary source + supplementary word list + upstream license texts); see [`zh-dict/README.md`](zh-dict/README.md) |
 | Repo | `assoc/` | 941 KB | **Chinese next-word association preset** shipped inside the keyboard (29,868 headwords / 86,476 next-word pairs; rebuilt 2026-11-24 with evaluation sentences held out), derived from the 50k-tier dictionary above + Tatoeba; see [`assoc/README.md`](assoc/README.md) |
@@ -33,7 +33,7 @@ matches the files installed on the phone.
 ```bash
 # Download the large files (or click them on the release page)
 for f in pivot_lite.bin pivot_full.sqlite.gz pivot_candidates.tsv.gz pivot_refined.tsv.gz; do
-  curl -LO "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-11-25b/$f"
+  curl -LO "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-01/$f"
 done
 gunzip -c pivot_candidates.tsv.gz | head -2
 ```
@@ -67,6 +67,7 @@ of anyone who already obtained that version under CC BY-SA 4.0 are unaffected.
 | [rime-pinyin-simp](https://github.com/rime/rime-pinyin-simp) | `zh-dict/` main-dictionary entries, pinyin, word frequencies | Apache-2.0 |
 | [jieba](https://github.com/fxsjy/jieba) | `zh-dict/` long-tail words and frequencies | MIT |
 | [pinyin-data](https://github.com/mozillazg/pinyin-data) | `zh-dict/` per-character readings | MIT |
+| [chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) (Copyright (c) 2016 JackeyGao) | `zh-dict/` classical poetry half-lines | MIT |
 | [OpenMultilingualWordNet](https://github.com/omwn/omw-data) (NICT Japanese WordNet, COW Chinese Open WordNet) | Chinese–Japanese sense-alignment evidence (build time only) | WordNet-style permissive license (commercial use allowed; no share-alike required) |
 | [Tatoeba](https://tatoeba.org/) | Example sentences and sentence-pair evidence (**sentence ids kept per sentence, traceable to original authors**) | CC BY 2.0 FR (partly CC0) |
 | [OpenCC](https://github.com/BYVoid/OpenCC) | Simplified/Traditional character tables (build time only) | Apache-2.0 |
@@ -84,7 +85,7 @@ OpenCC         1.1.9
 Unihan         16.0.0
 ```
 
-`pivot_lite.bin` and `pivot_full.sqlite` were regenerated on 2026-11-25 (`data-2026-11-25b`): common English words that had no foreign-row entry (`currently`, `respectively`, `recipe`) got an English key on an existing 50k-tier entry; an AI model picked the Chinese / Japanese headword **only among tier headwords whose own dictionary gloss contains the English word** (`tables/bridges/en_usage.tsv`, 1,396 words). Among the 20,000 most frequent English content words, whole-word coverage went from 71.3% to 80.3%. Earlier the same day (`data-2026-11-25`): common words that had no whole-word entry in the 50k tier were added by real-usage frequency (wordfreq 3.1.1, CC BY-SA 4.0): for each such word, an AI model picked the right counterpart **only among the existing candidate pairs** (`tables/bridges/usage_pairs.tsv`, 6,337 pairs; pairs whose other side is a single character are skipped), e.g. `互联网` → インターネット, `シリーズ` → 系列. Among the 20,000 most frequent content words, whole-word coverage went from 65.6% to 84.0% (Chinese) and from 58.2% to 74.9% (Japanese). Previous release `data-2026-11-24`: the English index can now pick a different entry per target language (posting flags bit1 / bit2 = "not for Chinese / not for Japanese", see `formats/pivot_lite.md` §7; `version` stays 1 and older readers behave as before); defaults for the 5,000 most frequent English words are chosen per target by Tatoeba sentence-pair association (`tables/bridges/en_rank.tsv`) among entries the target-side dictionary attests (`me` → 我 / 私, `do` → 做 / する, `is` → 是); common Chinese words that were split into single characters for Chinese→Japanese are now added when both dictionaries attest a rare shared gloss (`论坛` → フォーラム). Earlier releases: 2026-11-23b (clone entries, filled entries and acronyms in the English index) and 2026-11-23 (T5-7). `pivot_candidates` / `pivot_refined` are byte-identical to `data-2026-11-13`; `zh-dict/` was last regenerated on 2026-11-13.
+`pivot_lite.bin` was regenerated on 2026-11-30 (`data-2026-12-01`); `pivot_full.sqlite` and `examples/` are the build of 2026-11-25 after the English default-sense audit (the one shipped in the app, not published before). Chinese multi-character words that the foreign row used to split into single characters now get whole-word entries, chosen by fixed CC-CEDICT / JMdict rules (an AI model only nominated candidates; the dictionaries decide; `tables/pairs/zh_wholeword_t7_2.tsv`), and a few high-exposure mistranslations were fixed with dictionary evidence (`tables/overrides/zz_t7_2_mistranslations.tsv`, e.g. 金融业 no longer maps to 堤防). On real Chinese news / mixed text, the share of single-character fallback went from 15.7% to 10.9% (Chinese→Japanese) and from 16.4% to 11.4% (Chinese→English). Build-input tables used since 2026-11-25 are now published too (`tables/bridges/usage_new.tsv`, `default_audit.tsv`, `en_audit.tsv`). `zh-dict/` was regenerated on 2026-11-29 (adds classical poetry half-lines from chinese-poetry, MIT). Previous release `data-2026-11-25b`: common English words that had no foreign-row entry (`currently`, `respectively`, `recipe`) got an English key on an existing 50k-tier entry; an AI model picked the Chinese / Japanese headword **only among tier headwords whose own dictionary gloss contains the English word** (`tables/bridges/en_usage.tsv`, 1,396 words). Among the 20,000 most frequent English content words, whole-word coverage went from 71.3% to 80.3%. Earlier the same day (`data-2026-11-25`): common words that had no whole-word entry in the 50k tier were added by real-usage frequency (wordfreq 3.1.1, CC BY-SA 4.0): for each such word, an AI model picked the right counterpart **only among the existing candidate pairs** (`tables/bridges/usage_pairs.tsv`, 6,337 pairs; pairs whose other side is a single character are skipped), e.g. `互联网` → インターネット, `シリーズ` → 系列. Among the 20,000 most frequent content words, whole-word coverage went from 65.6% to 84.0% (Chinese) and from 58.2% to 74.9% (Japanese). Previous release `data-2026-11-24`: the English index can now pick a different entry per target language (posting flags bit1 / bit2 = "not for Chinese / not for Japanese", see `formats/pivot_lite.md` §7; `version` stays 1 and older readers behave as before); defaults for the 5,000 most frequent English words are chosen per target by Tatoeba sentence-pair association (`tables/bridges/en_rank.tsv`) among entries the target-side dictionary attests (`me` → 我 / 私, `do` → 做 / する, `is` → 是); common Chinese words that were split into single characters for Chinese→Japanese are now added when both dictionaries attest a rare shared gloss (`论坛` → フォーラム). Earlier releases: 2026-11-23b (clone entries, filled entries and acronyms in the English index) and 2026-11-23 (T5-7). `pivot_candidates` / `pivot_refined` are content-identical to `data-2026-11-13` (re-compressed; uncompressed sha256 unchanged).
 See `manifest.json` for each file's sha256.
 
 **Reproducibility**: rebuilding from the released `pivot_candidates` + `pivot_refined` + `pivot_examples` and `tables/`,
