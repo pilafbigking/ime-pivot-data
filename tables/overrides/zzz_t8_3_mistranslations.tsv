@@ -1,0 +1,38 @@
+entry_id	zh	ja_current	verdict	ja_fix	note	direction
+	大海	ます	bad		T8-3: ます 助动词误桥 sea/大海	ja
+	海	ます	bad		T8-3: ます 误桥 sea/海	ja
+	鲑鱼	ます	bad		T8-3: ます 误桥 trout/鲑鱼	ja
+	鲑	ます	bad		T8-3: ます 误桥 trout/鲑	ja
+	鳟鱼	ます	bad		T8-3: ます 误桥 trout/鳟鱼	ja
+	尊鱼	ます	bad		T8-3: ます 误桥 trout/尊鱼	ja
+	工蚁	あり	bad		T8-3: あり 误桥 ant/工蚁，改用 有	ja
+	一把抓	間に合う	bad		T8-3: 間に合う 误译，改用 来得及	ja
+	单车族	定例	bad		T8-3: 定例 误桥 regular=单车族	ja
+	器	脅し	bad		T8-3: 脅し 误译 器/device	ja
+	丹衷	リアル	bad		T8-3: リアル 误配 丹衷	ja
+	火鸡面	ラーメン屋	bad		T8-3: ラーメン屋 误配 火鸡面	ja
+	劈空扳害	体に悪い	bad		T8-3: 体に悪い 误配 劈空扳害	ja
+	疾病	不快	bad		T8-3: 不快 误配 疾病	ja
+	开初	早め	bad		T8-3: 早め 误配 开初	ja
+	永志不忘	ことはない	bad		T8-3: ことはない 误配 永志不忘	ja
+	不识抬举	多とする	bad		T8-3: 多とする 误配 反义词 不识抬举	ja
+	尖尖	高騰	bad		T8-3: 高騰 误配 尖尖/sharp	ja
+	函式库	館内	bad		T8-3: 館内 误配 函式库/library	ja
+	物价	株価	bad		T8-3: 株価 误配 物价	ja
+	任听	させる	bad		T8-3: させる 误配 任听	ja
+	好	らしい	bad		T8-3: らしい 误配 好/appropriate	ja
+	认可	礼状	bad		T8-3: 礼状 误配 认可（实为感谢信）	ja
+	被	ため	bad		T8-3: 被 误配 ため（截断释义）	zh
+	被	世論	bad		T8-3: 被 误配 世論	zh
+	号	電話	bad		T8-3: 号 误配 電話/call out	zh
+	面料	呉服	bad		T8-3: 面料 误配 和服布料 呉服	zh
+	炒股	在庫	bad		T8-3: 炒股 误配 在庫	zh
+	差评	批判	bad		T8-3: 差评 误配 批判	zh
+	哈哈	笑声	bad		T8-3: 哈哈 误配 中文汉字词 笑声	zh
+	送餐	交付	bad		T8-3: 送餐 误配 交付	zh
+	董事长	座長	bad		T8-3: 董事长 误配 座長	zh
+	进一步	割る	bad		T8-3: 进一步 误配 割る	zh
+	国家队	チーム	bad		T8-3: 国家队 误配 チーム	zh
+	副书记	書記官	bad		T8-3: 副书记 误配 書記官	zh
+	秉持	堅持	bad		T8-3: 秉持 误配非 JMdict 词 堅持，改用 守り抜く	zh
+	啦	声	bad		T8-3: 啦 误配 声	zh

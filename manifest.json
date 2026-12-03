@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "release": "data-2026-12-01",
-  "release_url": "https://github.com/pilafbigking/ime-pivot-data/releases/tag/data-2026-12-01",
+  "release": "data-2026-12-03",
+  "release_url": "https://github.com/pilafbigking/ime-pivot-data/releases/tag/data-2026-12-03",
   "license": "CC BY-SA 4.0",
   "source_version": "CC-CEDICT 2026-09-27; JMdict 2026-09-26; Tatoeba 2026-10-24; OpenCC ver.1.1.9; Unihan 16.0.0; OpenMultilingualWordNet 406bf83b3c50; zh-dict: rime-pinyin-simp 0c6861e, jieba 67fa2e3, pinyin-data 9d05c9e, chinese-poetry (2026-11-29)",
   "generated": {
-    "pivot_lite.bin": "2026-11-30",
-    "pivot_full.sqlite": "2026-11-30",
+    "pivot_lite.bin": "2026-12-02",
+    "pivot_full.sqlite": "2026-12-02",
     "zh-dict": "2026-12-01",
     "assoc_preset_zh.bin": "2026-11-13T05:20Z"
   },
   "provenance": {
-    "note": "这批文件就是随 App 分发的那一份：pivot_lite.bin 与 pivot_full.sqlite 的 sha256 与 App 内的一致。2026-12-01 重发（data-2026-12-01）：T7-2 外语行整词补档与错译修正（中文真实文章里拆成单字兜底的比例 中→日 15.7→10.9%、中→英 16.4→11.4%）；中文词库源随 2026-11-29 扩词更新（新增古诗词名句半句，来自 chinese-poetry，MIT）。候选表 / refined 内容与 data-2026-11-13 相同（重新压缩，解压后 sha256 不变）；pivot_full.sqlite 与 examples/ 是 2026-11-25 英文默认义项审计后打的那一份（App 内厚词典即此版，此前未公开）；T7-2 只重打了 pivot_lite.bin。",
-    "pipeline_commit": "2e4c522（产品仓库，私有；tables/ 下的表与该提交逐字节相同）",
+    "note": "这批文件就是随 App 分发的那一份：pivot_lite.bin 与 pivot_full.sqlite 的 sha256 与 App 内的一致。2026-12-03 重发（data-2026-12-03）：T8-3 外语行错译与拆字清理（日文源真实文章拆字兜底 10.73→6.66%，新闻 13.75→9.51%），新增 tables/pairs/t8_3_wholeword.tsv、tables/overrides/zzz_t8_3_mistranslations.tsv、tables/bridges/t8_3_en_audit.tsv；T8-5 厚词典与随包档同步重打（随包 75,396 条全收进厚词典，修正 12 条纯英文克隆条目的 has_full_entry 标记），examples/ 随之更新。候选表 / refined 内容与 data-2026-11-13 相同（压缩文件与 data-2026-12-01 逐字节相同）；zh-dict/ 与 assoc/ 未变。",
+    "pipeline_commit": "afea9ab（产品仓库，私有；tables/ 下的表与该提交逐字节相同）",
     "reproduce": "用本仓库的 pivot_candidates + pivot_refined + pivot_examples 与 tables/，按 formats/ 的说明可重建。实测：重建的 pivot_lite.bin 与发布版仅文件头偏移 40–42 的 3 个字节（构建时间戳）不同；重建的 pivot_full.sqlite 所有表逐行一致，仅 meta.generated_at 不同。",
     "tatoeba_exports_used": {
       "cmn_sentences.tsv": "7894ff352baf…",
@@ -27,25 +27,25 @@
   },
   "files": {
     "pivot_lite.bin": {
-      "bytes": 18257865,
-      "sha256": "b4e1c090d9f04f7f3aa68d92bb56dff565288359c3587d203106601352e62fd7",
+      "bytes": 18300753,
+      "sha256": "87650cdd95e8f3c1d899d5fde643eaa37013c95a8bbb87d2c97aad7c3c790145",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-01/pivot_lite.bin",
-      "description": "5 万档二进制（随键盘分发的那一档），75,208 条（2026-12-01 起含 T7-2 整词补档与错译修正，见 tables/pairs/zh_wholeword_t7_2.tsv、tables/overrides/zz_t7_2_mistranslations.tsv）"
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-03/pivot_lite.bin",
+      "description": "5 万档二进制（随键盘分发的那一档），75,396 条（2026-12-03 起另含 T8-3 日文源整词补档与错译清理，见 tables/pairs/t8_3_wholeword.tsv、tables/overrides/zzz_t8_3_mistranslations.tsv、tables/bridges/t8_3_en_audit.tsv）"
     },
     "pivot_full.sqlite.gz": {
-      "bytes": 38567756,
-      "sha256": "a78520221e04cec3dea8bc2fc9c9656053f4a636f9531d61040a0cb18375c21e",
+      "bytes": 38570715,
+      "sha256": "63c541868f3d50f5850cbf9b3abaed538bb4faa74ff4e4f8033a6484b93f4af1",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-01/pivot_full.sqlite.gz",
-      "description": "厚词典 SQLite（gzip），200,000 词条 / 200,000 义项 / 277,480 活用 / 188,831 例句（随宿主 App 分发）",
-      "sha256_uncompressed": "aa4179f7b6263d493fed826d6b8665a8085bab681498413b22fe95bc7bde1655"
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-03/pivot_full.sqlite.gz",
+      "description": "厚词典 SQLite（gzip），200,000 词条 / 200,000 义项 / 277,535 活用 / 188,684 例句（随宿主 App 分发；先收随包档全部条目，再按 id 补满 20 万）",
+      "sha256_uncompressed": "1b11b3a9c2387e73a137541556b36fea8a6d6ae2a100827f6130bae7a846dfe6"
     },
     "pivot_candidates.tsv.gz": {
       "bytes": 77525114,
       "sha256": "6e85fa9ddf4bf9f78c2f09b1c7aadfff58f0020636143c8b93d1bb9cb175d846",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-01/pivot_candidates.tsv.gz",
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-03/pivot_candidates.tsv.gz",
       "description": "源形态：1,539,158 条候选对（TSV，gzip）；列见 README",
       "sha256_uncompressed": "24dfd4519abf26f7b9dc3a91f3f86caef42eeca7d573bae40d8a5fa41aa8cca5"
     },
@@ -53,15 +53,15 @@
       "bytes": 30445439,
       "sha256": "20e6bbee80689c3e872adb9c34ffa222c7a3833a4737968d6b4c875621cb2e7e",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-01/pivot_refined.tsv.gz",
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-03/pivot_refined.tsv.gz",
       "description": "校正结果：1,539,158 行（entry_id / keep / confidence / default_key / 释义 / provider / note）；pivot_lite 与 pivot_full 的构建都读它",
       "sha256_uncompressed": "14d71464d34b3bdb4c6657166c0b20e3f2c99514e6542e4b5e2baa0ca0b25429"
     },
     "examples/pivot_examples.tsv.gz": {
-      "bytes": 5178422,
-      "sha256": "290dbb35a9458d35ce92adaa583649ebce29562cfb5180705967c23cda91473e",
+      "bytes": 5172078,
+      "sha256": "5e0d51e7881d98d1ac8585eeb584e31ff08a89e179131d03577c7ed7ae6441a8",
       "where": "git",
-      "description": "例句缓存（gzip）：188,831 句，列 id / 中文 / 译文 / 语言 / Tatoeba 句子 id（CC BY 2.0 FR，可回溯原作者）"
+      "description": "例句缓存（gzip）：188,684 句，列 id / 中文 / 译文 / 语言 / Tatoeba 句子 id（CC BY 2.0 FR，可回溯原作者）"
     },
     "tables/pairs/en_glosses.tsv": {
       "bytes": 6599,
@@ -242,6 +242,24 @@
       "bytes": 43633,
       "sha256": "983fd2c1dd08334566e09725e4c6c5d0bf37ccc4703b2f234680661a1affa24a",
       "description": "英文默认义项审计结果（en_audit.py 生成，build_lite 读）"
+    },
+    "tables/pairs/t8_3_wholeword.tsv": {
+      "where": "git",
+      "bytes": 19159,
+      "sha256": "edf76b9dab1cf3e4c5c9b6613da0cba06bf46db8cf68a2ba0ba923e2ef8d37d1",
+      "description": "T8-3 日文源（及中文源）多字整词补档：真实文章里被拆成单字兜底的词，按 JMdict / CC-CEDICT 规则取整词对照（列 mode / zh / ja / en / kana / pos / zh_trad / jmdict_seq / source / note）；AI 只提名候选，收不收由词典规则决定"
+    },
+    "tables/overrides/zzz_t8_3_mistranslations.tsv": {
+      "where": "git",
+      "bytes": 2266,
+      "sha256": "78070ed4d401de5b1c01f1f37c3074f5cc36aae281615a1032ab51ad483b30cd",
+      "description": "T8-3 外语行高曝光错译修正（如 ます 被误桥成 海 / 大海），每条有词典证据"
+    },
+    "tables/bridges/t8_3_en_audit.tsv": {
+      "where": "git",
+      "bytes": 942,
+      "sha256": "06c9c57828ed887aecc65362c6c76faf81f515fba106e94c32986a838c2b407f",
+      "description": "T8-3 英文源默认译法清理（en_audit 增量表），按 CC-CEDICT 严格匹配等规则改选"
     }
   }
 }

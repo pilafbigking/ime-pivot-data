@@ -1,0 +1,16 @@
+# T8-3 英文源默认译法清理（en_audit 增量表，供 t8_3_cleanup.py 加载）。
+en	zh_current	zh_pick	ja_current	ja_pick	note
+town	小镇	城镇			T8-3: cedict:strict + gold_annotated
+regards	请多关照	心意			T8-3: cedict:inflect (regard)
+threat	潜在威胁	威胁			T8-3: cedict:strict
+look for	寻摸	寻找	漁る	探す	T8-3: jmdict first gloss 'to look for'
+stack			盛る	スタック	T8-3: jmdict:strict + google_mt
+shot			一発	ショット	T8-3: jmdict:strict + gold_annotated + google_mt
+evening			夕方	夕刻	T8-3: jmdict:strict + gold_annotated
+expect			期待	見込む	T8-3: jmdict:inflect (to expect)
+relate			係る	関係	T8-3: jmdict:inflect (relation)
+conclude			密接	結ぶ	T8-3: jmdict:strict
+announce			公表	発表	T8-3: google_mt '発表した' + common translation
+form			用紙	形式	T8-3: jmdict:strict
+identify			告げる	特定	T8-3: jmdict:strict
+decade			十	十年	T8-3: jmdict:strict

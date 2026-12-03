@@ -1,0 +1,174 @@
+mode	zh	ja	en	kana	pos	zh_trad	jmdict_seq	source	note
+ja_wholeword	被爆者	被爆者	hibakusha	ひばくしゃ	名詞	被爆者	1484550	r1_kanji_en_overlap	occ=2
+ja_wholeword	露天	露天	open air	ろてん	名詞	露天	1560170	r1_kanji_en_overlap	occ=2
+ja_wholeword	国内外	国内外	inside and outside the country	こくないがい	名詞	國內外	1981350	r1_kanji_en_overlap	occ=1
+ja_wholeword	干事长	幹事長	chief secretary	かんじちょう	名詞	幹事長	1212130	r1_kanji_en_overlap	occ=1
+ja_wholeword	线状	線状	linear	せんじょう	名詞	線狀	1981800	r1_bridge:strict	occ=1
+ja_wholeword	游学	遊学	studying abroad	ゆうがく	名詞	遊學	1639170	r1_en_stem_overlap	occ=1
+ja_wholeword	中日	中日	China and Japan	ちゅうにち	名詞	中日	1425210	r1_kanji_en_overlap	occ=1
+ja_wholeword	周知	周知	common knowledge	しゅうち	名詞	周知	1331210	r1_kanji_en_overlap	occ=1
+ja_wholeword	自动化	自動化	automation	じどうか	名詞	自動化	1318370	r1_kanji_en_overlap	occ=1
+ja_wholeword	森林浴	森林浴	forest bathing	しんりんよく	名詞	森林浴	1814380	r1_kanji_en_overlap	occ=1
+ja_wholeword	满帆	満帆	full sail	まんぱん	名詞	滿帆	2854043	r1_en_stem_overlap	occ=1
+ja_wholeword	花鸟	花鳥	flowers and birds	かちょう	名詞	花鳥	1194800	r1_kanji_en_overlap	occ=1
+ja_wholeword	风月	風月	nature's beauty	ふうげつ	名詞	風月	1843960	r1_kanji_en_overlap	occ=1
+ja_wholeword	弘法	弘法	spreading Buddhist teachings	ぐほう	名詞	弘法	1873000	r1_kanji_en_overlap	occ=1
+ja_wholeword	石火	石火	flint fire	せっか	名詞	石火	1382500	r1_kanji_en_overlap	occ=1
+ja_wholeword	明镜	明鏡	polished mirror	めいきょう	名詞	明鏡	1674690	r1_kanji_en_overlap	occ=1
+ja_wholeword	文殊	文殊	Manjushri	もんじゅ	名詞	文殊	1505450	r1_kanji_en_overlap	occ=1
+ja_wholeword	灾区	被災地	stricken area	ひさいち	名詞	災區	1484460	ai_nom_en_stem_overlap	occ=5
+ja_wholeword	停水	断水	suspension of water supply	だんすい	名詞	停水	1419660	ai_nom_bridge:strict	occ=3
+ja_wholeword	当局	当局者	authority	とうきょくしゃ	名詞	當局	1449040	ai_nom_bridge:inflect	occ=3
+ja_wholeword	杏	アンズ	apricot	あんず	名詞	杏	1586930	ai_nom_kanji_en_overlap	occ=3
+ja_wholeword	好感	好印象	good impression	こういんしょう	名詞	好感	2070910	ai_nom_bridge:strict	occ=3
+ja_wholeword	跌价	値下がり	price decline	ねさがり	名詞	跌價	1430770	ai_nom_bridge:strict	occ=2
+ja_wholeword	生命线	ライフライン	utilities	ライフライン	名詞	生命線	1988560	ai_nom_bridge:strict	occ=2
+ja_wholeword	加息	利上げ	increase in interest rates	りあげ	名詞	加息	1758130	ai_nom_en_stem_overlap	occ=2
+ja_wholeword	热浪	熱波	heat wave	ねっぱ	名詞	熱浪	1832310	ai_nom_bridge:strict	occ=2
+ja_wholeword	公积金	積立金	reserve	つみたてきん	名詞	公積金	1383100	ai_nom_en_stem_overlap	occ=2
+ja_wholeword	抱石	ボルダリング	bouldering	ボルダリング	名詞	抱石	2830016	ai_nom_bridge:strict	occ=2
+ja_wholeword	宽敞	広々	extensive	ひろびろ	名詞	寬敞	1602380	ai_nom_bridge:strict	occ=2
+ja_wholeword	客户	取引先	customer	とりひきさき	名詞	客戶	1599130	ai_nom_bridge:strict	occ=2
+ja_wholeword	根深蒂固	根強い	firmly rooted	ねづよい	名詞	根深蒂固	1290150	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	溺水	水難	drowning	すいなん	名詞	溺水	1737910	ai_nom_bridge:inflect	occ=1
+ja_wholeword	美军	アメリカ軍	US military	アメリカぐん	名詞	美軍	2578740	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	吊唁	弔問	condolence call	ちょうもん	名詞	吊唁	1427750	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	资产	アセット	asset	アセット	名詞	資產	2431720	ai_nom_bridge:inflect	occ=1
+ja_wholeword	和平	ピース	peace	ピース	名詞	和平	1106220	ai_nom_bridge:strict	occ=1
+ja_wholeword	不正常	不順	irregular	ふじゅん	名詞	不正常	1492810	ai_nom_bridge:strict	occ=1
+ja_wholeword	致歉	陳謝	apology	ちんしゃ	名詞	致歉	1432170	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	救济	リリーフ	relief	リリーフ	名詞	救濟	1143270	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	非处方药	市販薬	over-the-counter drug	しはんやく	名詞	非處方藥	1993990	ai_nom_bridge:strict	occ=1
+ja_wholeword	出借	貸し出す	lend	かしだす	名詞	出借	1411130	ai_nom_bridge:strict	occ=1
+ja_wholeword	闪亮	キラキラ	glittering	きらきら	名詞	閃亮	1003500	ai_nom_bridge:inflect	occ=1
+ja_wholeword	喂	ねね	hey	ねね	名詞	喂	2826108	ai_nom_bridge:strict	occ=1
+ja_wholeword	渊源	ゆかり	connection	ゆかり	名詞	淵源	1013030	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	研讨会	検討会	meeting convened to discuss issues	けんとうかい	名詞	研討會	2056180	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	街坊	町内	neighborhood	ちょうない	名詞	街坊	1428800	ai_nom_bridge:strict	occ=1
+ja_wholeword	特别	特段	exceptional	とくだん	名詞	特別	1455160	ai_nom_bridge:strict	occ=1
+ja_wholeword	比赛	プレー	play	プレイ	名詞	比賽	1116400	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	宣传	パブリシティ	publicity	パブリシティー	名詞	宣傳	1102270	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	低迷	落ち込み	decline	おちこみ	名詞	低迷	2013500	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	相当	だいぶん	considerably	だいぶ	名詞	相當	1414920	ai_nom_bridge:strict	occ=1
+ja_wholeword	推特	ツイッター	Twitter	ツイッター	名詞	推特	2524100	ai_nom_bridge:strict	occ=1
+ja_wholeword	买卖	売り買い	trade	うりかい	名詞	買賣	2012850	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	怎样	どういう	what kind of	どういう	名詞	怎樣	1008920	ai_nom_bridge:strict	occ=1
+ja_wholeword	哇	うわー	yikes	うわ	名詞	哇	2061250	ai_nom_bridge:strict	occ=1
+ja_wholeword	水	ウォーター	water	ウォーター	名詞	水	2440940	ai_nom_bridge:strict	occ=1
+ja_wholeword	秋装	秋服	autumn clothing	あきふく	名詞	秋裝	2851695	ai_nom_bridge:strict	occ=1
+ja_wholeword	体育	アスレチック	athletics	アスレチック	名詞	體育	1016200	ai_nom_bridge:strict	occ=1
+ja_wholeword	拥挤	混み合う	be crowded	こみあう	名詞	擁擠	1288770	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	侄子	甥っ子	nephew	おいっこ	名詞	姪子	2138500	ai_nom_bridge:strict	occ=1
+ja_wholeword	臂力	腕力	strength in one's arms	わんりょく	名詞	臂力	1562950	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	退房	チェックアウト	checking out	チェックアウト	名詞	退房	1077560	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	碱	アルカリ	alkali	アルカリ	名詞	鹼	1019210	ai_nom_bridge:strict	occ=1
+ja_wholeword	欢迎	ウェルカム	welcome	ウェルカム	名詞	歡迎	1026290	ai_nom_bridge:strict	occ=1
+ja_wholeword	东方	オリエンタル	Oriental	オリエンタル	名詞	東方	1035540	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	驱邪	厄払い	exorcism	やくばらい	名詞	驅邪	1537930	ai_nom_bridge:strict	occ=1
+ja_wholeword	快递	宅配便	express home delivery service	たくはいびん	名詞	快遞	1415790	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	防范	防犯	prevention of crime	ぼうはん	名詞	防範	1520570	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	对策	対処法	coping method	たいしょほう	名詞	對策	2396440	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	招呼	声がけ	saying something	こえかけ	名詞	招呼	2653310	ai_nom_bridge:inflect	occ=1
+ja_wholeword	远程	リモート	remote	リモート	名詞	遠程	1143070	ai_nom_bridge:strict	occ=1
+ja_wholeword	外出	外出中	while being out of the	がいしゅつちゅう	名詞	外出	1806470	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	各处	各所	each place	かくしょ	名詞	各處	1205050	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	起承转合	起承転結	introduction	きしょうてんけつ	名詞	起承轉合	1795530	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	初衷	初志	one's original intention	しょし	名詞	初衷	1342750	ai_nom_bridge:strict	occ=1
+ja_wholeword	质朴	質実	simplicity	しつじつ	名詞	質樸	1647290	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	报应	応報	retribution	おうほう	名詞	報應	1180050	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	自画像	自画	picture painted by oneself	じが	名詞	自畫像	1726150	ai_nom_bridge:strict	occ=1
+ja_wholeword	大胆	不敵	daring	ふてき	名詞	大膽	1493940	ai_nom_bridge:strict	occ=1
+ja_wholeword	心态	心機	mental state	しんき	名詞	心態	1793800	ai_nom_bridge:strict	occ=1
+ja_wholeword	绝境	絶体	desperate situation with no escape	ぜったい	名詞	絕境	2844961	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	断气	絶命	end of life	ぜつめい	名詞	斷氣	1386980	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	好意	魚心	kindness	うおごころ	名詞	好意	2110820	ai_nom_bridge:strict	occ=1
+ja_wholeword	水性	水心	middle of a body of water	すいしん	名詞	水性	2573490	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	查收	査収	checking and receiving	さしゅう	名詞	查收	1638490	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	例会	定例会	regular meeting	ていれいかい	名詞	例會	1777100	ai_nom_bridge:strict	occ=1
+ja_wholeword	估价	見積り	estimate	みつもり	名詞	估價	1604590	ai_nom_bridge:strict	occ=1
+ja_wholeword	在家	在宅	being at home	ざいたく	名詞	在家	1296540	ai_nom_en_stem_overlap	occ=1
+wholeword	防控	防疫	prevent and control	ぼうえき	名詞	防控	1520230	ai_nom_en_stem_overlap	occ=2
+wholeword	素质教育	全人教育	all-round education	ぜんじんきょういく	名詞	素質教育	1824090	ai_nom_bridge:strict	occ=1
+wholeword	驻华	在中	stationed in China	ざいちゅう	名詞	駐華	1741030	ai_nom_en_stem_overlap	occ=1
+wholeword	开门红	幸先	a good beginning	さいさき	名詞	開門紅	2055650	ai_nom_en_stem_overlap	occ=1
+wholeword	文艺演出	公演	theatrical performance	こうえん	名詞	文藝演出	1273280	ai_nom_en_stem_overlap	occ=1
+wholeword	全息	ホログラフィック	holographic	ホログラフィック	名詞	全息	1122950	ai_nom_bridge:strict	occ=1
+wholeword	辩证	弁証法的	investigate	べんしょうほうてき	名詞	辯證	1681300	ai_nom_en_stem_overlap	occ=1
+wholeword	复盘	感想戦	replay the game	かんそうせん	名詞	復盤	2842022	ai_nom_en_stem_overlap	occ=1
+wholeword	灵动	機敏	be quick-witted	きびん	名詞	靈動	1221170	ai_nom_en_stem_overlap	occ=1
+wholeword	星级	星	star rating	ほし	名詞	星級	1376310	ai_nom_en_stem_overlap	occ=1
+wholeword	筛查	スクリーニング	screen	スクリーニング	名詞	篩查	1068540	ai_nom_bridge:inflect	occ=1
+wholeword	分布式	分散型	distributed	ぶんさんがた	名詞	分佈式	1503590	ai_nom_en_stem_overlap	occ=1
+wholeword	即可	すぐに	equivalent to 就可以	すぐに	名詞	即可	1430620	ai_nom_en_stem_overlap	occ=1
+wholeword	环环相扣	密接	closely linked with one another	みっせつ	名詞	環環相扣	1528290	ai_nom_en_stem_overlap	occ=1
+wholeword	同桌	隣席	desk-mate	りんせき	名詞	同桌	1555860	ai_nom_en_stem_overlap	occ=1
+wholeword	餐巾纸	ナプキン	paper napkin	ナプキン	名詞	餐巾紙	1090630	ai_nom_bridge:strict	occ=1
+wholeword	吉他谱	タブ譜	guitar tablature	タブふ	名詞	吉他譜	2866226	ai_nom_en_stem_overlap	occ=1
+wholeword	鸟语花香	春爛漫	lit. birdsong and fragrant flowers	はるらんまん	名詞	鳥語花香	2672400	ai_nom_en_stem_overlap	occ=1
+wholeword	悬梁刺股	苦学	study assiduously and tirelessly	くがく	名詞	懸樑刺股	1244410	ai_nom_en_stem_overlap	occ=1
+wholeword	学而不厌	勉学	study tirelessly	べんがく	名詞	學而不厭	1512660	ai_nom_en_stem_overlap	occ=1
+wholeword	一叶知秋	兆し	a straw in the wind	きざし	名詞	一葉知秋	1591160	ai_nom_en_stem_overlap	occ=1
+wholeword	一叶障目	木を見て森を見ず	lit. eyes obscured by a single leaf	きをみてもりをみず	名詞	一葉障目	2078140	ai_nom_en_stem_overlap	occ=1
+wholeword	日月如梭	光陰矢の如し	the sun and moon like a shuttle	こういんやのごとし	名詞	日月如梭	1272860	ai_nom_en_stem_overlap	occ=1
+ja_wholeword	赛博	サイバー	cyber-	サイバー	名詞	賽博	1056050	ai_p2_bridge:strict	occ=2
+ja_wholeword	接客	接客	serving customers	せっきゃく	名詞	接客	1385360	ai_p2_kanji_en_overlap	occ=2
+ja_wholeword	水手	マリナーズ	Seattle Mariners	マリナーズ	名詞	水手	5082133	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	产后	産後	after childbirth	さんご	名詞	產後	1303790	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	死囚	死刑囚	criminal condemned to death	しけいしゅう	名詞	死囚	1310820	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	理事会	理事会	board of directors	りじかい	名詞	理事會	1795740	ai_p2_kanji_en_overlap	occ=1
+ja_wholeword	作风	働き方	work style	はたらきかた	名詞	作風	2831250	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	拖长	長期化	lengthening	ちょうきか	名詞	拖長	2518750	ai_p2_bridge:inflect	occ=1
+ja_wholeword	司法部	法務省	Ministry of Justice	ほうむしょう	名詞	司法部	1517460	ai_p2_bridge:strict	occ=1
+ja_wholeword	一边	ながら	while	ながら	名詞	一邊	1459640	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	相伴	相伴	partaking	しょうばん	名詞	相伴	2021210	ai_p2_kanji_en_overlap	occ=1
+ja_wholeword	新锐	先進的	advanced	せんしんてき	名詞	新銳	2871189	ai_p2_bridge:strict	occ=1
+ja_wholeword	沙瓦	サワー	sour cocktail	サワー	名詞	沙瓦	1058190	ai_p2_bridge:strict	occ=1
+ja_wholeword	开朗	開放的	open	かいほうてき	名詞	開朗	2530850	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	日式	和室	Japanese-style room	わしつ	名詞	日式	1562110	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	南十字座	南十字星	Southern Cross	みなみじゅうじせい	名詞	南十字座	1460370	ai_p2_bridge:strict	occ=1
+ja_wholeword	闻所未闻	未聞	unheard	みもん	名詞	聞所未聞	1528020	ai_p2_bridge:strict	occ=1
+ja_wholeword	身经百战	百戦	hundred battles	ひゃくせん	名詞	身經百戰	2849662	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	训练	錬磨	training	れんま	名詞	訓練	1618590	ai_p2_bridge:strict	occ=1
+ja_wholeword	贯彻	貫徹	accomplishment	かんてつ	名詞	貫徹	1215090	ai_p2_kanji_en_overlap	occ=1
+ja_wholeword	刚健	剛健	vigour	ごうけん	名詞	剛健	1284120	ai_p2_kanji_en_overlap	occ=1
+ja_wholeword	破竹之势	破竹	irresistible	はちく	名詞	破竹之勢	1681490	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	不休	不休	no rest	ふきゅう	名詞	不休	2846616	ai_p2_kanji_en_overlap	occ=1
+ja_wholeword	公道	公明	fairness	こうめい	名詞	公道	1274850	ai_p2_bridge:strict	occ=1
+ja_wholeword	公道	正大	fairness	せいだい	名詞	公道	1377540	ai_p2_bridge:strict	occ=1
+ja_wholeword	月底	今月末	end of this month	こんげつまつ	名詞	月底	1289120	ai_p2_en_stem_overlap	occ=1
+ja_wholeword	提案	企画書	proposal	きかくしょ	名詞	提案	1218160	ai_p2_bridge:strict	occ=1
+wholeword	微创	最小侵襲手術	minimally invasive	さいしょうしんしゅうしゅじゅつ	名詞	微創	2868059	ai_p2_en_stem_overlap	occ=1
+wholeword	病毒感染	感染	viral infection	かんせん	名詞	病毒感染	1212470	ai_p2_en_stem_overlap	occ=1
+wholeword	光伏	光電池	photovoltaic	こうでんち	名詞	光伏	1273090	ai_p2_en_stem_overlap	occ=1
+wholeword	自强不息	自己研鑽	strive unremittingly	じこけんさん	名詞	自強不息	2476740	ai_p2_bridge:strict	occ=1
+ja_wholeword	女士	さん	Mr	さん	名詞	女士	1005340	curated_neither_fix	proxy_fix
+ja_wholeword	真实	リアル	real	リアル	名詞	真實	1140990	curated_neither_fix	proxy_fix
+ja_wholeword	例行	定例	regular	ていれい	名詞	例行	1435800	curated_neither_fix	proxy_fix
+ja_wholeword	不快	不快	displeasure	ふかい	名詞	不快	1491570	curated_neither_fix	proxy_fix
+ja_wholeword	股价	株価	stock prices	かぶか	名詞	股價	1208950	curated_neither_fix	proxy_fix
+ja_wholeword	飙升	高騰	sharp rise	こうとう	名詞	飆升	1283870	curated_neither_fix	proxy_fix
+ja_wholeword	拉面	ラーメン屋	ramen restaurant	ラーメンや	名詞	拉麵	2688030	curated_neither_fix	proxy_fix
+ja_wholeword	赞赏	多とする	appreciate	たとする	名詞	讚賞	1854410	curated_neither_fix	proxy_fix
+ja_wholeword	仿佛	みたい	like	みたい	名詞	仿佛	2016410	curated_neither_fix	proxy_fix
+ja_wholeword	提早	早め	early	はやめ	名詞	提早	2078850	curated_neither_fix	proxy_fix
+ja_wholeword	威胁	脅し	threat	おどし	名詞	威脅	1630260	curated_neither_fix	proxy_fix
+ja_wholeword	不必	ことはない	there is no need to	ことはない	名詞	不必	2585230	curated_neither_fix	proxy_fix
+ja_wholeword	让	させる	allow	させる	名詞	讓	1005160	curated_neither_fix	proxy_fix
+ja_wholeword	傍晚	夕刻	evening	ゆうこく	名詞	傍晚	1542710	curated_neither_fix	proxy_fix
+ja_wholeword	破纪录	記録的	record-breaking	きろくてき	名詞	破紀錄	1795450	curated_neither_fix	proxy_fix
+ja_wholeword	自给自足	自給率	self-sufficiency	じきゅうりつ	名詞	自給自足	1936870	curated_neither_fix	proxy_fix
+ja_wholeword	补贴	交付金	subsidy	こうふきん	名詞	補貼	1272530	curated_neither_fix	proxy_fix
+ja_wholeword	射击	ショット	shot	ショット	名詞	射擊	1062690	curated_neither_fix	proxy_fix
+wholeword	秉持	守り抜く	uphold	まもりぬく	名詞	秉持	1327110	curated_neither_fix	proxy_fix
+wholeword	被	受ける	used to indicate passive voice	うける	名詞	被	1329590	curated_neither_fix	proxy_fix
+wholeword	号	号	number	ごう	名詞	號	1284220	curated_neither_fix	proxy_fix
+wholeword	面料	生地	material for making clothes	きじ	名詞	面料	1379330	curated_neither_fix	proxy_fix
+wholeword	炒股	株取引	speculate in stocks	かぶとりひき	名詞	炒股	2652270	curated_neither_fix	proxy_fix
+wholeword	差评	悪評	adverse criticism	あくひょう	名詞	差評	1152420	curated_neither_fix	proxy_fix
+wholeword	送餐	出前	home delivery of meal	でまえ	名詞	送餐	1339530	curated_neither_fix	proxy_fix
+wholeword	董事长	取締役会長	chairman of the board of directors	とりしまりやくかいちょう	名詞	董事長	2012600	curated_neither_fix	proxy_fix
+wholeword	国家队	ナショナルチーム	national team	ナショナルチーム	名詞	國家隊	1987470	curated_neither_fix	proxy_fix
+wholeword	进一步	一段	go a step further	いちだん	名詞	進一步	1164690	curated_neither_fix	proxy_fix
+wholeword	际会	機会	opportunity	きかい	名詞	際會	1220800	curated_neither_fix	proxy_fix
+wholeword	哈哈	笑い声	laughing out loud	わらいごえ	名詞	哈哈	1351310	curated_neither_fix	proxy_fix
+wholeword	啦	助詞	sentence-final particle	じょし	名詞	啦	1344630	curated_neither_fix	proxy_fix
