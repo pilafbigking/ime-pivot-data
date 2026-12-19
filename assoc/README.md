@@ -39,8 +39,8 @@ alone gives a table that differs slightly from this file.
 ## Contents
 
 - Format: `../formats/assoc_preset.md`
-- 29,868 headwords / 86,476 pairs / 964,026 bytes
-- Built 2026-11-24 (previous build 2026-11-13: 30,132 headwords / 87,458 pairs); sha256 in `../manifest.json`
+- 31,494 headwords / 88,737 pairs / 1,009,790 bytes
+- Built 2026-12-19 from the updated 50k-tier Chinese dictionary (previous build 2026-11-24: 29,868 headwords / 86,476 pairs); sha256 in `../manifest.json`
 
 ## Rebuilding
 

@@ -1,18 +1,21 @@
 {
   "schema": 2,
-  "release": "data-2026-12-03",
-  "release_url": "https://github.com/pilafbigking/ime-pivot-data/releases/tag/data-2026-12-03",
+  "release": "data-2026-12-19",
+  "release_url": "https://github.com/pilafbigking/ime-pivot-data/releases/tag/data-2026-12-19",
   "license": "CC BY-SA 4.0",
-  "source_version": "CC-CEDICT 2026-09-27; JMdict 2026-09-26; Tatoeba 2026-10-24; OpenCC ver.1.1.9; Unihan 16.0.0; OpenMultilingualWordNet 406bf83b3c50; zh-dict: rime-pinyin-simp 0c6861e, jieba 67fa2e3, pinyin-data 9d05c9e, chinese-poetry (2026-11-29)",
+  "source_version": "CC-CEDICT 2026-09-27; JMdict 2026-09-26; Tatoeba 2026-10-24; OpenCC ver.1.1.9; Unihan 16.0.0; OpenMultilingualWordNet 406bf83b3c50; zh-dict: rime-pinyin-simp 0c6861e, jieba 67fa2e3, pinyin-data 9d05c9e, chinese-poetry (2026-11-29 / b8594f81a897), zhwiki titles 2026-12-02; ngram: zhwiki-p1 (2026-11-28), jawiki-p1 (2026-11-30), RealPersonaChat (train 80%), LCCC (MIT), Tatoeba 2026-10-24, Qwen2.5-0.5B generated text (Apache-2.0)",
   "generated": {
-    "pivot_lite.bin": "2026-12-02",
-    "pivot_full.sqlite": "2026-12-02",
-    "zh-dict": "2026-12-01",
-    "assoc_preset_zh.bin": "2026-11-13T05:20Z"
+    "pivot_lite.bin": "2026-12-19",
+    "pivot_full.sqlite": "2026-12-19",
+    "zh-dict": "2026-12-19",
+    "assoc_preset_zh.bin": "2026-12-19",
+    "zh_ngram.bin": "2026-12-07",
+    "ja_ngram.bin": "2026-12-07",
+    "zh-dict/zh_wiki_titles.tsv": "2026-12-06"
   },
   "provenance": {
-    "note": "这批文件就是随 App 分发的那一份：pivot_lite.bin 与 pivot_full.sqlite 的 sha256 与 App 内的一致。2026-12-03 重发（data-2026-12-03）：T8-3 外语行错译与拆字清理（日文源真实文章拆字兜底 10.73→6.66%，新闻 13.75→9.51%），新增 tables/pairs/t8_3_wholeword.tsv、tables/overrides/zzz_t8_3_mistranslations.tsv、tables/bridges/t8_3_en_audit.tsv；T8-5 厚词典与随包档同步重打（随包 75,396 条全收进厚词典，修正 12 条纯英文克隆条目的 has_full_entry 标记），examples/ 随之更新。候选表 / refined 内容与 data-2026-11-13 相同（压缩文件与 data-2026-12-01 逐字节相同）；zh-dict/ 与 assoc/ 未变。",
-    "pipeline_commit": "afea9ab（产品仓库，私有；tables/ 下的表与该提交逐字节相同）",
+    "note": "这批文件就是随 App 分发的那一份：pivot_lite.bin、pivot_full.sqlite、zh_ngram.bin、ja_ngram.bin（App 内为 mozc/ja_ngram.bin）、zh-dict/（含 zh_wiki_titles.tsv）与 assoc/assoc_preset_zh.bin 的 sha256 与 App 内的一致。2026-12-19 重发（data-2026-12-19）：基于产品仓库 origin/main（817af07）同步重建 pivot_lite.bin（151,878 条）、pivot_full.sqlite（200,000 词条 / 183,381 例句，随包档 81,156 条全收）、examples/pivot_examples.tsv.gz、zh-dict/（tri_zh_pinyin.5w.dict.yaml 231,207 条，cedict_supplement.tsv 125,415 条）与 assoc/assoc_preset_zh.bin（31,494 词头 / 88,737 对）；并首次把 3 份 CC BY-SA 4.0 派生文件加入公开范围：zh_ngram.bin、ja_ngram.bin 与 zh-dict/zh_wiki_titles.tsv（18,233 条），附 formats/zh_ngram.md。候选表 / refined 内容与 data-2026-11-13 相同。",
+    "pipeline_commit": "817af07（产品仓库，私有）",
     "reproduce": "用本仓库的 pivot_candidates + pivot_refined + pivot_examples 与 tables/，按 formats/ 的说明可重建。实测：重建的 pivot_lite.bin 与发布版仅文件头偏移 40–42 的 3 个字节（构建时间戳）不同；重建的 pivot_full.sqlite 所有表逐行一致，仅 meta.generated_at 不同。",
     "tatoeba_exports_used": {
       "cmn_sentences.tsv": "7894ff352baf…",
@@ -27,19 +30,19 @@
   },
   "files": {
     "pivot_lite.bin": {
-      "bytes": 18300753,
-      "sha256": "87650cdd95e8f3c1d899d5fde643eaa37013c95a8bbb87d2c97aad7c3c790145",
+      "bytes": 29243705,
+      "sha256": "e33898d99dad3c68dd988f1485368993b4fba4ea1f8b1fceee8f55c80d2c9c92",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-03/pivot_lite.bin",
-      "description": "5 万档二进制（随键盘分发的那一档），75,396 条（2026-12-03 起另含 T8-3 日文源整词补档与错译清理，见 tables/pairs/t8_3_wholeword.tsv、tables/overrides/zzz_t8_3_mistranslations.tsv、tables/bridges/t8_3_en_audit.tsv）"
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-19/pivot_lite.bin",
+      "description": "5 万档二进制（随键盘分发的那一档），151,878 条（56,858 中文词头 / 33,404 日文词头）"
     },
     "pivot_full.sqlite.gz": {
-      "bytes": 38570715,
-      "sha256": "63c541868f3d50f5850cbf9b3abaed538bb4faa74ff4e4f8033a6484b93f4af1",
+      "bytes": 38860393,
+      "sha256": "2a288e88d1640ba4c4826ab09403cf156364685334152c8a4a240100ef293a5b",
       "where": "release",
-      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-03/pivot_full.sqlite.gz",
-      "description": "厚词典 SQLite（gzip），200,000 词条 / 200,000 义项 / 277,535 活用 / 188,684 例句（随宿主 App 分发；先收随包档全部条目，再按 id 补满 20 万）",
-      "sha256_uncompressed": "1b11b3a9c2387e73a137541556b36fea8a6d6ae2a100827f6130bae7a846dfe6"
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-19/pivot_full.sqlite.gz",
+      "description": "厚词典 SQLite（gzip），200,000 词条 / 200,000 义项 / 269,870 活用 / 183,381 例句（随宿主 App 分发；先收随包档全部 81,156 条，再按 id 补满 20 万）",
+      "sha256_uncompressed": "8a14f2af6f9fa182adb36c186825ee282aa579fa4b90d8ef94b64a3effc61737"
     },
     "pivot_candidates.tsv.gz": {
       "bytes": 77525114,
@@ -58,10 +61,10 @@
       "sha256_uncompressed": "14d71464d34b3bdb4c6657166c0b20e3f2c99514e6542e4b5e2baa0ca0b25429"
     },
     "examples/pivot_examples.tsv.gz": {
-      "bytes": 5172078,
-      "sha256": "5e0d51e7881d98d1ac8585eeb584e31ff08a89e179131d03577c7ed7ae6441a8",
+      "bytes": 5276280,
+      "sha256": "2596a24c64b0a562deab16cc832ae3cc1e3e0b4247f9491d55d4e7719fd8eb6a",
       "where": "git",
-      "description": "例句缓存（gzip）：188,684 句，列 id / 中文 / 译文 / 语言 / Tatoeba 句子 id（CC BY 2.0 FR，可回溯原作者）"
+      "description": "例句缓存（gzip）：183,381 句，列 id / 中文 / 译文 / 语言 / Tatoeba 句子 id（CC BY 2.0 FR，可回溯原作者）"
     },
     "tables/pairs/en_glosses.tsv": {
       "bytes": 6599,
@@ -130,16 +133,16 @@
       "description": "人工种子词表（构建输入）"
     },
     "zh-dict/tri_zh_pinyin.5w.dict.yaml": {
-      "bytes": 4761401,
-      "sha256": "55f702016ce2b9bc85e1f0a89f517749b226732c2ad0f738e5a1ccf07c0e3ceb",
+      "bytes": 5802406,
+      "sha256": "9ce1a32e47a41bf87302bba280d292025220cd2720f83c97ffd00d71c492c3d2",
       "where": "git",
-      "description": "中文输入词库源，5 万档（App 默认）：词 / 拼音 / 权重"
+      "description": "中文输入词库源，5 万档（App 默认，231,207 条，与发货档 rime/tri_zh_pinyin.dict.yaml 逐字节相同）：词 / 拼音 / 权重"
     },
     "zh-dict/cedict_supplement.tsv": {
-      "bytes": 2961118,
-      "sha256": "88f70c58dc1a4c8d1cc3e31fd61a12e90644aa31db439c15e0da3c8f83edb692",
+      "bytes": 3592769,
+      "sha256": "23fe828c641aebb88bfa426f2ba02618763eb77214cfc2dbf89dccabb38123cd",
       "where": "git",
-      "description": "其中的补词表（取自 CC-CEDICT + 项目自建现代词），80,151 条"
+      "description": "其中的补词表（取自 CC-CEDICT + 项目自建现代词 + 古诗词半句 + 中文维基条目标题新词），125,415 条"
     },
     "zh-dict/licenses/jieba.MIT.txt": {
       "bytes": 1075,
@@ -160,20 +163,20 @@
       "description": "上游许可原文"
     },
     "zh-dict/README.md": {
-      "bytes": 2139,
-      "sha256": "36564714f29c573dd786871f906749528817ac5906c98674ccda285ea1919a8f",
+      "bytes": 2607,
+      "sha256": "e7222d8fe7212a80509f3ad4ea70559571c968be4012b060c9add8eba28c1647",
       "where": "git",
       "description": "zh-dict 的来源与署名说明"
     },
     "assoc/assoc_preset_zh.bin": {
-      "bytes": 964026,
-      "sha256": "679410ff8733ec073387a71528caf46b5196c82d98be7883edc2c1c345ab5900",
+      "bytes": 1009790,
+      "sha256": "84eb576a2fab9f624dc9d67c21d07ff5588b941b21fa16a7262c041c50c1cd46",
       "where": "git",
-      "description": "中文下一词联想预置表（随键盘分发）：29,868 个词头 / 86,476 对；由 5 万档中文词典（CC BY-SA 4.0 派生）+ Tatoeba 中文句库统计而来，构建期已按黑名单剔除敏感对；2026-11-24 起留出评测句不计入（见 assoc/README.md）；不再用手写种子与 2 字词拆分补充"
+      "description": "中文下一词联想预置表（随键盘分发）：31,494 个词头 / 88,737 对；2026-12-19 由新版 5 万档中文词典（CC BY-SA 4.0 派生）+ Tatoeba 中文句库统计而来，构建期已按黑名单剔除 207 条敏感对并排除评测句与留出桶（见 assoc/README.md）"
     },
     "assoc/README.md": {
-      "bytes": 2741,
-      "sha256": "5693ab633cbdd838fa8a7609f054e8813d1a24bdbd8533d909687106743f6f58",
+      "bytes": 2788,
+      "sha256": "da1e12144c14fceffac1afa48e98a26aa84ac163a34d779ddead81d4e99c3424",
       "where": "git",
       "description": "联想表的来源、许可与重建说明"
     },
@@ -190,10 +193,10 @@
       "sha256": "32338fea229bcdc1368031735058d26c136213503dd93797576a397c581a60b7"
     },
     "formats/pivot_lite.md": {
+      "bytes": 13427,
+      "sha256": "931977b518e481f18f4c767b5cc31ed45b8fdf36420d71f634cd71336720b082",
       "where": "git",
-      "description": null,
-      "bytes": 12014,
-      "sha256": "fcbf5e1420be99ae1bb9f2256a671f5d61426122f5d481e0b1f89e38ec574a1b"
+      "description": "pivot_lite.bin 二进制格式说明"
     },
     "tables/bridges/usage_pairs.tsv": {
       "where": "git",
@@ -260,6 +263,32 @@
       "bytes": 942,
       "sha256": "06c9c57828ed887aecc65362c6c76faf81f515fba106e94c32986a838c2b407f",
       "description": "T8-3 英文源默认译法清理（en_audit 增量表），按 CC-CEDICT 严格匹配等规则改选"
+    },
+    "zh_ngram.bin": {
+      "bytes": 70787272,
+      "sha256": "6d31740f030fa8a0396024a0decc2bf63e569978d14fdb9e5265bb7e8a04da9e",
+      "where": "release",
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-19/zh_ngram.bin",
+      "description": "中文整句重排书面语记忆：字级 6 阶 n-gram（stupid backoff 哈希表，只读 mmap；来源：中文维基第 1 段 CC BY-SA 4.0、Tatoeba cmn CC BY 2.0 FR、LCCC MIT、Qwen2.5-0.5B 生成文本 Apache-2.0 与项目自写句；仅存 24 位哈希指纹与量化概率，不含原文；按 CC BY-SA 4.0 改编作品公开）"
+    },
+    "ja_ngram.bin": {
+      "bytes": 26826112,
+      "sha256": "11c81da9d729f826718de9c97527ab437129f1305225ea2f8e1aeb82cf93fd18",
+      "where": "release",
+      "url": "https://github.com/pilafbigking/ime-pivot-data/releases/download/data-2026-12-19/ja_ngram.bin",
+      "description": "日文整句重排书面语记忆（App 内路径 mozc/ja_ngram.bin）：字级 6 阶 n-gram（stupid backoff 哈希表，只读 mmap；来源：日文维基第 1 段 CC BY-SA 4.0、RealPersonaChat 训练集 CC BY-SA 4.0、Tatoeba jpn CC BY 2.0 FR；仅存哈希指纹与量化概率，不含原文；按 CC BY-SA 4.0 改编作品公开）"
+    },
+    "zh-dict/zh_wiki_titles.tsv": {
+      "bytes": 565625,
+      "sha256": "085b777545839e088c60c37eb9f2bac6ac8a854d35b717d67ceae35dc5b6b665",
+      "where": "git",
+      "description": "中文维基百科条目标题新词表（18,233 条，CC BY-SA 4.0；zhwiki-latest-all-titles-in-ns0.gz 2026-12-02 派生，署名维基百科贡献者）"
+    },
+    "formats/zh_ngram.md": {
+      "bytes": 3106,
+      "sha256": "108547f33dfaf2ffc173d87e54281bc9d4d8352631bd2db0a7e39236b629da3d",
+      "where": "git",
+      "description": "zh_ngram.bin 与 ja_ngram.bin 字级 n-gram 二进制格式说明"
     }
   }
 }
